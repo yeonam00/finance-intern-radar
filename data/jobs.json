@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-29 07:50",
+ "generated_at": "2026-11-29 12:42",
  "today": "2026-11-29",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
    "fetched": 1044,
-   "sec": 78.7,
+   "sec": 77.3,
    "kept": 48
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 284,
-   "sec": 16.1,
+   "sec": 4.7,
    "kept": 8
   },
   {
@@ -35,36 +35,36 @@
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 815,
-   "sec": 50.9,
-   "kept": 35
+   "fetched": 981,
+   "sec": 50.5,
+   "kept": 36
   },
   {
    "name": "잡코리아",
    "ok": true,
    "fetched": 242,
-   "sec": 23.0,
+   "sec": 23.1,
    "kept": 33
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 492,
-   "sec": 30.2,
+   "fetched": 493,
+   "sec": 30.7,
    "kept": 15
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 63,
-   "sec": 16.1,
+   "sec": 15.9,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 76,
-   "sec": 10.6,
+   "sec": 10.7,
    "kept": 2
   },
   {
@@ -72,28 +72,28 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.8,
+   "sec": 132.2,
    "kept": 0
   },
   {
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 42,
-   "sec": 3.8,
+   "sec": 3.9,
    "kept": 17
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 41.2,
+   "sec": 41.0,
    "kept": 19
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 21,
-   "sec": 69.8,
+   "sec": 70.6,
    "kept": 3
   }
  ],
@@ -405,6 +405,26 @@
    ],
    "first_seen": "2026-11-19",
    "is_new": false
+  },
+  {
+   "source": "사람인",
+   "company": "EY한영",
+   "title": "금융컨설팅본부 Digital Platforms팀 컨설턴트",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681779",
+   "deadline": "2026-12-06",
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "서울 영등포구 경력2년↑ 대졸↑ 정규직·인턴직 IT컨설팅 , 금융컨설팅 , IT컨설팅 , 컨설턴트 , 서비스기획 외 등록일 26/11/26",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681779"
+    }
+   ],
+   "first_seen": "2026-11-29",
+   "is_new": true
   },
   {
    "source": "링커리어",
@@ -975,6 +995,10 @@
      "url": "https://linkareer.com/activity/346642"
     },
     {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686643"
+    },
+    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441515"
     },
@@ -1088,7 +1112,7 @@
    "posted": null,
    "intern": false,
    "category": "은행·보험·기타",
-   "extra": "인천 미추홀구 신입·경력 학력무관 정규직·인턴직 증권영업 , 금융상품영업 , 고객관리 , 영업 , 영업직 외 수정일 26/11/20",
+   "extra": "인천 미추홀구 신입·경력 학력무관 정규직·인턴직 증권영업 , 금융상품영업 , 영업 , 고객관리 , 영업직 외 수정일 26/11/20",
    "sources": [
     {
      "name": "사람인",
@@ -1268,7 +1292,7 @@
    "posted": null,
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 용산구 경력무관 대졸↑ 인턴직 비서 , 사무보조 , 사무행정 , 서류관리 , 자료입력 외 수정일 26/11/19",
+   "extra": "서울 용산구 경력무관 대졸↑ 인턴직 비서 , 법무 , 자료입력 , 자료조사 , OA 외 수정일 26/11/19",
    "sources": [
     {
      "name": "사람인",
@@ -1492,7 +1516,7 @@
    "posted": null,
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 강남구 신입 학력무관 인턴직 문서작성 , 연결회계 , 회계결산 , 재무 , 컨설팅 수정일 26/11/24",
+   "extra": "서울 강남구 신입 학력무관 인턴직 연결회계 , 문서작성 , 재무 , 회계결산 , 컨설팅 수정일 26/11/24",
    "sources": [
     {
      "name": "사람인",
@@ -1676,7 +1700,7 @@
    "posted": null,
    "intern": false,
    "category": "자산운용",
-   "extra": "경기 성남시 분당구 신입·경력 학력무관 계약직·인턴직 사무보조 , IR/공시 , 자산운용 , 사무직 , 총무 외 수정일 26/11/25",
+   "extra": "경기 성남시 분당구 신입·경력 학력무관 계약직·인턴직 IR/공시 , 자산운용 , 사무직 , 총무 , 문서작성 외 수정일 26/11/25",
    "sources": [
     {
      "name": "사람인",
@@ -1736,7 +1760,7 @@
    "posted": null,
    "intern": false,
    "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자자산 , 투자심사 , 사업제휴 , 시장조사 외 등록일 26/11/13",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자심사 , 엑셀러레이팅 , 신사업발굴 , 트렌드분석 외 등록일 26/11/13",
    "sources": [
     {
      "name": "사람인",
@@ -1760,7 +1784,7 @@
    "posted": null,
    "intern": false,
    "category": "은행·보험·기타",
-   "extra": "서울 마포구 신입 학력무관 인턴직 230 만원 투자분석 , 기술지원 , 유지보수 , 채용담당자 , HRD 외 등록일 26/11/18",
+   "extra": "서울 마포구 신입 학력무관 인턴직 230 만원 투자분석 , 유지보수 , 사업관리 , 홍보 , 언론홍보 외 등록일 26/11/18",
    "sources": [
     {
      "name": "사람인",
@@ -1792,6 +1816,26 @@
   },
   {
    "source": "사람인",
+   "company": "정책컨설팅더지음",
+   "title": "과학기술정책 및 전략기획 컨설팅 지원 인턴 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55176897",
+   "deadline": null,
+   "deadline_note": "상시채용",
+   "posted": null,
+   "intern": false,
+   "category": "컨설팅",
+   "extra": "서울 금천구 경력무관 대졸↑ 인턴직 220 만원 자료조사 , 정책연구 , 조사분석 수정일 26/11/23",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55176897"
+    }
+   ],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "사람인",
    "company": "보험계리법인지아컨설팅",
    "title": "보험계리법인지아컨설팅(주) 인턴 모집",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55617257",
@@ -1812,26 +1856,6 @@
     }
    ],
    "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "사람인",
-   "company": "정책컨설팅더지음",
-   "title": "과학기술정책 및 전략기획 컨설팅 지원 인턴 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55176897",
-   "deadline": null,
-   "deadline_note": "상시채용",
-   "posted": null,
-   "intern": false,
-   "category": "컨설팅",
-   "extra": "서울 금천구 경력무관 대졸↑ 인턴직 220 만원 정책연구 , 자료조사 , 컨설팅 , 조사분석 수정일 26/11/23",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55176897"
-    }
-   ],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -1877,26 +1901,6 @@
    ],
    "first_seen": "2026-11-20",
    "is_new": false
-  },
-  {
-   "source": "사람인",
-   "company": "아이비커리어",
-   "title": "[여의도/인턴] KIS자산평가 경영기획실 파견인턴 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502990",
-   "deadline": null,
-   "deadline_note": "채용시",
-   "posted": null,
-   "intern": false,
-   "category": "신용평가",
-   "extra": "서울 영등포구 경력무관 학력무관 파견직 경리 , 경리사무원 , 전산회계 , AICPA , CFA 외 등록일 26/11/06",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502990"
-    }
-   ],
-   "first_seen": "2026-11-26",
-   "is_new": true
   },
   {
    "source": "잡코리아",
