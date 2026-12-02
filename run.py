@@ -12,6 +12,7 @@
 import argparse
 import difflib
 import json
+import os
 import re
 import sys
 import time
@@ -179,6 +180,30 @@ def main():
         raw_cache.write_text(json.dumps({"raw": raw, "status": status}, ensure_ascii=False), encoding="utf-8")
 
     today = TODAY.isoformat()
+
+    # 접속이 막혀 실패한 사이트는 지난번에 모은 공고(마감 전)를 그대로 유지한다.
+    # GitHub 서버(해외 IP)를 막는 사이트가 있어서, 한 번 실패로 공고가 통째로 사라지지 않게 하려는 것.
+    prev_payload = {}
+    if STORE.exists():
+        try:
+            prev_payload = json.loads(STORE.read_text(encoding="utf-8"))
+        except Exception:
+            prev_payload = {}
+    failed = {s["name"] for s in status if not s["ok"]}
+    carry_cut = (TODAY - dt.timedelta(days=45)).isoformat()
+    for p in prev_payload.get("jobs", []):
+        alive = (p.get("deadline") or "") >= today if p.get("deadline") else (p.get("first_seen") or today) >= carry_cut
+        if not alive:
+            continue
+        for s in p.get("sources", []):
+            if s["name"] in failed:
+                raw.append({"source": s["name"], "company": p["company"], "title": p["title"], "url": s["url"],
+                            "deadline": p.get("deadline"), "deadline_note": p.get("deadline_note"),
+                            "posted": p.get("posted"), "intern": True, "category": None, "extra": "",
+                            "sources": [], "carried": True})
+    for s in status:
+        if not s["ok"]:
+            s["carried"] = sum(1 for j in raw if j.get("carried") and j["source"] == s["name"])
     kept = []
     for j in raw:
         intern = j["intern"] or is_intern(j["title"]) or (
@@ -219,8 +244,9 @@ def main():
     for s in status:
         s["kept"] = sum(1 for j in jobs if any(x["name"] == s["name"] for x in j["sources"]))
 
+    runner = "GitHub 서버" if os.environ.get("GITHUB_ACTIONS") else "로컬 PC"
     payload = {"generated_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "today": today,
-               "status": status, "jobs": jobs}
+               "runner": runner, "status": status, "jobs": jobs}
     STORE.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     out = render(payload, ROOT / "dashboard.html")
     print(f"\n수집 {len(raw)}건 → 금융 인턴 {len(kept)}건 → 중복 병합 후 {len(jobs)}건")

@@ -259,7 +259,7 @@ section.aux{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap
     '<div class="kpi urgent"><b>'+urgent+'</b><span>7일 안에 마감</span></div>'+
     '<div class="kpi fresh"><b>'+fresh+'</b><span>최근 3일 새로 올라옴</span></div>'+
     '<div class="kpi"><b>'+okSrc+'<small style="font-size:14px;color:var(--muted)">/'+D.status.length+'</small></b><span>수집 성공한 사이트</span></div>';
-  $('stamp').innerHTML = '수집 '+esc(D.generated_at)+' KST<br>하루 4번 자동 갱신';
+  $('stamp').innerHTML = '수집 '+esc(D.generated_at)+' KST · '+esc(D.runner||'')+'<br>하루 4번 자동 갱신';
 
   // 출처 select
   const srcNames = [...new Set(jobs.flatMap(j=>j.sources.map(s=>s.name)))].sort();
@@ -320,7 +320,7 @@ section.aux{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap
 
   // 수집 현황
   $('status').innerHTML = '<thead><tr><th>사이트</th><th>상태</th><th style="text-align:right">가져온 공고</th><th style="text-align:right">금융 인턴</th></tr></thead><tbody>'+
-    D.status.map(s=>'<tr><td>'+esc(s.name)+'</td><td class="'+(s.ok?'ok':'err')+'" title="'+esc(s.error||'')+'">'+(s.ok?'성공':'실패')+'</td><td class="num">'+s.fetched+'</td><td class="num">'+(s.kept||0)+'</td></tr>').join('')+'</tbody>';
+    D.status.map(s=>'<tr><td>'+esc(s.name)+'</td><td class="'+(s.ok?'ok':'err')+'" title="'+esc(s.error||'')+'">'+(s.ok?'성공':(s.carried?'실패 · 지난 결과 '+s.carried+'건 유지':'실패'))+'</td><td class="num">'+s.fetched+'</td><td class="num">'+(s.kept||0)+'</td></tr>').join('')+'</tbody>';
 
   // 직접 확인 링크
   $('manual').innerHTML = D.manual.map(([g,items])=>'<h3>'+esc(g)+'</h3><ul>'+items.map(([n,u,note])=>
