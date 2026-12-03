@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-02 17:48",
- "today": "2026-12-02",
+ "generated_at": "2026-12-03 22:21",
+ "today": "2026-12-03",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1021,
-   "sec": 66.9,
-   "kept": 48
+   "fetched": 1032,
+   "sec": 69.5,
+   "kept": 52
   },
   {
    "name": "자소설닷컴",
    "ok": true,
-   "fetched": 247,
-   "sec": 4.9,
+   "fetched": 266,
+   "sec": 8.4,
    "kept": 5
   },
   {
@@ -23,89 +23,151 @@
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
    "fetched": 0,
    "sec": 0.5,
-   "carried": 34,
-   "kept": 34
+   "carried": 32,
+   "kept": 32
   },
   {
    "name": "원티드",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
-   "fetched": 0,
-   "sec": 0.2,
-   "carried": 0,
+   "ok": true,
+   "fetched": 1438,
+   "sec": 115.8,
    "kept": 0
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 974,
-   "sec": 82.3,
-   "kept": 33
+   "fetched": 826,
+   "sec": 46.8,
+   "kept": 32
   },
   {
    "name": "잡코리아",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%A6%9D%EA%B6%8C%20%EC%9D%B8%ED%84%B4&tabType=recruit (Caused by ConnectTimeou",
-   "fetched": 0,
-   "sec": 130.7,
-   "carried": 31,
-   "kept": 30
+   "ok": true,
+   "fetched": 237,
+   "sec": 22.1,
+   "kept": 32
   },
   {
    "name": "피플앤잡",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9D%B8%ED%84%B4&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(hos",
-   "fetched": 0,
-   "sec": 130.7,
-   "carried": 15,
-   "kept": 15
+   "ok": true,
+   "fetched": 510,
+   "sec": 28.8,
+   "kept": 16
   },
   {
    "name": "잡알리오",
    "ok": true,
-   "fetched": 84,
-   "sec": 21.3,
+   "fetched": 87,
+   "sec": 20.2,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 86,
-   "sec": 10.9,
-   "kept": 2
+   "sec": 10.6,
+   "kept": 3
   },
   {
    "name": "금융투자협회",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.8,
-   "carried": 33,
+   "sec": 130.4,
+   "carried": 32,
    "kept": 32
   },
   {
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 49,
-   "sec": 3.3,
-   "kept": 18
+   "sec": 3.2,
+   "kept": 16
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 40.5,
+   "sec": 43.9,
    "kept": 16
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 21,
-   "sec": 113.5,
+   "sec": 71.5,
    "kept": 3
   }
  ],
  "jobs": [
+  {
+   "source": "링커리어",
+   "company": "EY한영",
+   "title": "[EY 한영] 세무부문 FY26 연말정산 인턴",
+   "url": "https://linkareer.com/activity/368911",
+   "deadline": "2026-12-10",
+   "deadline_note": null,
+   "posted": null,
+   "intern": true,
+   "category": "회계법인·FAS",
+   "extra": "재무/회계/세무",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/368911"
+    }
+   ],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "source": "링커리어",
+   "company": "EY한영",
+   "title": "[EY한영] 2026 연말정산 인턴",
+   "url": "https://linkareer.com/activity/368764",
+   "deadline": "2026-12-10",
+   "deadline_note": null,
+   "posted": null,
+   "intern": true,
+   "category": "회계법인·FAS",
+   "extra": "재무/IR",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/368764"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478026"
+    }
+   ],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "source": "링커리어",
+   "company": "EY한영",
+   "title": "[EY한영] 전략·재무자문부문 Deal1팀 단기 인턴",
+   "url": "https://linkareer.com/activity/368634",
+   "deadline": "2026-12-05",
+   "deadline_note": null,
+   "posted": "2026-12-01",
+   "intern": true,
+   "category": "회계법인·FAS",
+   "extra": "재무/회계/세무",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/368634"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585029"
+    }
+   ],
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
   {
    "source": "링커리어",
    "company": "EY한영",
@@ -151,6 +213,10 @@
      "url": "https://linkareer.com/activity/368171"
     },
     {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741861"
+    },
+    {
      "name": "캐치",
      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584811"
     }
@@ -173,6 +239,14 @@
     {
      "name": "링커리어",
      "url": "https://linkareer.com/activity/368025"
+    },
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741840"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477064"
     },
     {
      "name": "캐치",
@@ -223,12 +297,12 @@
      "url": "https://linkareer.com/activity/367456"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584346"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436185"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584346"
     }
    ],
    "first_seen": "2026-11-26",
@@ -241,7 +315,7 @@
    "url": "https://linkareer.com/activity/367114",
    "deadline": "2026-12-06",
    "deadline_note": null,
-   "posted": "2026-11-24",
+   "posted": "2026-11-25",
    "intern": true,
    "category": "회계법인·FAS",
    "extra": "재무/IR",
@@ -255,217 +329,108 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671928"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583846"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433372"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6325395"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583846"
     }
    ],
    "first_seen": "2026-11-26",
    "is_new": false
   },
   {
-   "source": "사람인",
+   "source": "잡코리아",
    "company": "EY한영",
-   "title": "금융컨설팅본부 Digital Platforms팀 컨설턴트",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681779",
-   "deadline": "2026-12-06",
+   "title": "컨설팅부문 프로세스 혁신(PI) 프로젝트 인턴",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50476998",
+   "deadline": null,
    "deadline_note": null,
    "posted": null,
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 영등포구 경력2년↑ 대졸↑ 정규직·인턴직 IT컨설팅 , 금융컨설팅 , IT컨설팅 , 컨설턴트 , 서비스기획 외 등록일 26/11/26",
+   "extra": "오늘 뜬 따끈한 공고 | 스크랩 | 컨설팅부문 프로세스 혁신(PI) 프로젝트 인턴 | 한영회계법인 | 서울 영등포구 | 회계·세무·법무, 컨설턴트 | 홈페이지 지원 | 신입",
    "sources": [
     {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681779"
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50476998"
     }
    ],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
-   "source": "캐치",
-   "company": "EY한영",
-   "title": "전략·재무자문부문 Deal1팀 단기 인턴 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585029",
-   "deadline": "2026-12-05",
+   "source": "링커리어",
+   "company": "유진자산운용",
+   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
+   "url": "https://linkareer.com/activity/368632",
+   "deadline": "2026-12-07",
    "deadline_note": null,
    "posted": "2026-12-01",
    "intern": true,
-   "category": "회계법인·FAS",
-   "extra": "",
+   "category": "자산운용",
+   "extra": "자산운용/펀드",
    "sources": [
     {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/368632"
+    },
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472270"
+    },
+    {
      "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585029"
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585136"
+    },
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43358"
     }
    ],
-   "carried": true,
    "first_seen": "2026-12-02",
    "is_new": true
   },
   {
    "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] 사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
-   "url": "https://linkareer.com/activity/368421",
-   "deadline": "2026-12-16",
+   "company": "삼일PwC",
+   "title": "[삼일피더블유씨엑셀러레이션센터] LoS Support팀 인턴 채용",
+   "url": "https://linkareer.com/activity/368630",
+   "deadline": "2026-12-13",
    "deadline_note": null,
-   "posted": null,
+   "posted": "2026-12-02",
    "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "백엔드/서버개발",
+   "category": "회계법인·FAS",
+   "extra": "재무/회계/세무",
    "sources": [
     {
      "name": "링커리어",
-     "url": "https://linkareer.com/activity/368421"
+     "url": "https://linkareer.com/activity/368630"
+    },
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732899"
+    },
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6329735"
     },
     {
      "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b0f9ace2d46e812bc224f32"
+     "url": "https://www.superookie.com/jobs/6b0fc035155c9b24d24e4fb2"
     }
    ],
    "first_seen": "2026-12-02",
    "is_new": true
-  },
-  {
-   "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] 콘텐츠 제작 어시스턴트 (체험형 인턴)",
-   "url": "https://linkareer.com/activity/367699",
-   "deadline": "2026-12-17",
-   "deadline_note": null,
-   "posted": "2026-11-27",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "시장조사/리서치 전체",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/367699"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584717"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445231"
-    }
-   ],
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] 교육/문화 어시스턴트 (체험형 인턴)",
-   "url": "https://linkareer.com/activity/367473",
-   "deadline": "2026-12-14",
-   "deadline_note": null,
-   "posted": "2026-11-25",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "교육기획/교재개발",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/367473"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584415"
-    }
-   ],
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] AI Native 인증 서비스 기획자 (채용연계형 인턴)",
-   "url": "https://linkareer.com/activity/366002",
-   "deadline": "2026-12-07",
-   "deadline_note": null,
-   "posted": "2026-11-20",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "서비스기획/운영",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/366002"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107335"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583286"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] AI 프로덕트 디자이너 (채용연계형 인턴)",
-   "url": "https://linkareer.com/activity/365993",
-   "deadline": "2026-12-04",
-   "deadline_note": null,
-   "posted": "2026-11-20",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "AI/ML엔지니어 그래픽/시각디자인",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/365993"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107334"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583283"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50405685"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "source": "링커리어",
-   "company": "카카오뱅크",
-   "title": "[카카오뱅크] 금융거래정보제공 업무 담당자 (채용연계형 인턴)",
-   "url": "https://linkareer.com/activity/358453",
-   "deadline": "2027-01-19",
-   "deadline_note": null,
-   "posted": null,
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "데이터분석 재무/회계/세무",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/358453"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
   },
   {
    "source": "링커리어",
@@ -488,16 +453,16 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728789"
     },
     {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b0f72877fc47101de577e52"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50469171"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6329499"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6b0f72877fc47101de577e52"
     }
    ],
    "first_seen": "2026-12-02",
@@ -520,16 +485,16 @@
      "url": "https://linkareer.com/activity/367377"
     },
     {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6325833"
+    },
+    {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b07983d48c41a5f895c5233"
     },
     {
      "name": "캐치",
      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584148"
-    },
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6325833"
     }
    ],
    "first_seen": "2026-11-26",
@@ -576,16 +541,16 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658928"
     },
     {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6324550"
+    },
+    {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b0533dfc9077b22d80bf6b2"
     },
     {
      "name": "캐치",
      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583736"
-    },
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6324550"
     }
    ],
    "first_seen": "2026-11-24",
@@ -674,30 +639,6 @@
   {
    "source": "사람인",
    "company": "삼일PwC",
-   "title": "[삼일PwC액셀러레이션센터] LoS Support팀 인턴 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732899",
-   "deadline": "2026-12-13",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "회계법인·FAS",
-   "extra": "서울 용산구 경력무관 초대졸↑ 인턴직 회계 , 세무회계 , 재무 , 관리회계 , 경영지원 외 등록일 26/12/02",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732899"
-    },
-    {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b0fc035155c9b24d24e4fb2"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
-   "company": "삼일PwC",
    "title": "[삼일회계법인] AX Node XBRL센터 - 신입 채용",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55539083",
    "deadline": null,
@@ -742,6 +683,162 @@
   },
   {
    "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] 사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+   "url": "https://linkareer.com/activity/368421",
+   "deadline": "2026-12-16",
+   "deadline_note": null,
+   "posted": "2026-12-02",
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "백엔드/서버개발",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/368421"
+    },
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107488"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6b0f9ace2d46e812bc224f32"
+    }
+   ],
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
+   "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] 콘텐츠 제작 어시스턴트 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/367699",
+   "deadline": "2026-12-17",
+   "deadline_note": null,
+   "posted": "2026-11-27",
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "시장조사/리서치 전체",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/367699"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445231"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584717"
+    }
+   ],
+   "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] 교육/문화 어시스턴트 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/367473",
+   "deadline": "2026-12-14",
+   "deadline_note": null,
+   "posted": "2026-11-25",
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "교육기획/교재개발",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/367473"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584415"
+    }
+   ],
+   "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] AI Native 인증 서비스 기획자 (채용연계형 인턴)",
+   "url": "https://linkareer.com/activity/366002",
+   "deadline": "2026-12-07",
+   "deadline_note": null,
+   "posted": "2026-11-20",
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "서비스기획/운영",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/366002"
+    },
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107335"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583286"
+    }
+   ],
+   "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] AI 프로덕트 디자이너 (채용연계형 인턴)",
+   "url": "https://linkareer.com/activity/365993",
+   "deadline": "2026-12-04",
+   "deadline_note": null,
+   "posted": "2026-11-20",
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "AI/ML엔지니어 그래픽/시각디자인",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/365993"
+    },
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107334"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583283"
+    }
+   ],
+   "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
+   "company": "카카오뱅크",
+   "title": "[카카오뱅크] 금융거래정보제공 업무 담당자 (채용연계형 인턴)",
+   "url": "https://linkareer.com/activity/358453",
+   "deadline": "2027-01-19",
+   "deadline_note": null,
+   "posted": null,
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "데이터분석 재무/회계/세무",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/358453"
+    }
+   ],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
    "company": "카카오페이손해보험",
    "title": "[카카오페이손해보험] 2027 채용연계형 인턴_계리 분야",
    "url": "https://linkareer.com/activity/368380",
@@ -761,12 +858,12 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55723007"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585034"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463925"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585034"
     }
    ],
    "first_seen": "2026-12-02",
@@ -789,12 +886,12 @@
      "url": "https://linkareer.com/activity/368296"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584977"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467348"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584977"
     }
    ],
    "first_seen": "2026-12-02",
@@ -838,7 +935,7 @@
    "posted": "2026-11-16",
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 강남구 신입 학력무관 인턴직 연결회계 , 문서작성 , 재무 , 회계결산 , 컨설팅 수정일 26/11/24",
+   "extra": "서울 강남구 신입 학력무관 인턴직 문서작성 , 연결회계 , 회계결산 , 재무 , 컨설팅 수정일 26/11/24",
    "sources": [
     {
      "name": "사람인",
@@ -949,12 +1046,12 @@
      "url": "https://linkareer.com/activity/367870"
     },
     {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14954"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450728"
+    },
+    {
+     "name": "고려대 경영CDC",
+     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14954"
     }
    ],
    "first_seen": "2026-12-01",
@@ -977,48 +1074,16 @@
      "url": "https://linkareer.com/activity/367867"
     },
     {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14953"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450729"
+    },
+    {
+     "name": "고려대 경영CDC",
+     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14953"
     }
    ],
    "first_seen": "2026-12-01",
    "is_new": true
-  },
-  {
-   "source": "링커리어",
-   "company": "NH-Amundi자산운용",
-   "title": "[NH-Amundi자산운용] 주식운용부문 주식리서치본부 인턴사원 채용공고",
-   "url": "https://linkareer.com/activity/367004",
-   "deadline": "2026-12-02",
-   "deadline_note": null,
-   "posted": "2026-11-19",
-   "intern": true,
-   "category": "자산운용",
-   "extra": "전체",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/367004"
-    },
-    {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14926"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584012"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386937"
-    }
-   ],
-   "first_seen": "2026-11-20",
-   "is_new": false
   },
   {
    "source": "링커리어",
@@ -1042,46 +1107,6 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
-   "company": "하나손해보험",
-   "title": "2027년 신입사원 채용(채용연계형 인턴)(상품개발/보험계리)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713464",
-   "deadline": "2026-12-13",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 종로구 신입 대졸↑ 인턴직 손해보험사 , 보험상품개발 , 상품기획 , 상품분석 , 상품관리 외 수정일 26/12/01",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713464"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
-   "company": "하나손해보험",
-   "title": "2027년 신입사원 채용(채용연계형 인턴)(AI/데이터)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713542",
-   "deadline": "2026-12-13",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 종로구 신입 대졸↑ 인턴직 AI(인공지능) , 데이터분석가 , AI(인공지능) , 데이터엔지니어 , 데이터분석 외 수정일 26/12/01",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713542"
-    }
-   ],
-   "first_seen": "2026-12-02",
    "is_new": true
   },
   {
@@ -1242,8 +1267,8 @@
    "title": "[딜로이트 안진회계법인] 회계감사부문 ASSURANCE DELIVERY CENTER 그룹 인턴",
    "url": "https://linkareer.com/activity/366592",
    "deadline": "2026-12-04",
-   "deadline_note": null,
-   "posted": "2026-11-27",
+   "deadline_note": "내일마감",
+   "posted": "2026-11-24",
    "intern": true,
    "category": "회계법인·FAS",
    "extra": "전체 재무/회계/세무",
@@ -1257,20 +1282,20 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656266"
     },
     {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14950"
-    },
-    {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b04fc9b611fee38ee1f7862"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422291"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6324386"
+    },
+    {
+     "name": "고려대 경영CDC",
+     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14950"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6b04fc9b611fee38ee1f7862"
     }
    ],
    "first_seen": "2026-11-24",
@@ -1297,20 +1322,20 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647756"
     },
     {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b03e747dc6d1f56fd435cc3"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583523"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417163"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6323801"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6b03e747dc6d1f56fd435cc3"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583523"
     }
    ],
    "first_seen": "2026-11-24",
@@ -1323,7 +1348,7 @@
    "url": "https://linkareer.com/activity/365735",
    "deadline": "2026-12-23",
    "deadline_note": null,
-   "posted": "2026-11-23",
+   "posted": "2026-11-19",
    "intern": true,
    "category": "회계법인·FAS",
    "extra": "전체 전체",
@@ -1337,6 +1362,14 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620831"
     },
     {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399234"
+    },
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6321531"
+    },
+    {
      "name": "고려대 경영CDC",
      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14934"
     },
@@ -1347,14 +1380,6 @@
     {
      "name": "캐치",
      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583121"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399234"
-    },
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6321531"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1381,20 +1406,20 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620361"
     },
     {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6afe9bb969f2e4413c5dd662"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583109"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50398841"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6321510"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6afe9bb969f2e4413c5dd662"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583109"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1417,8 +1442,12 @@
      "url": "https://linkareer.com/activity/346642"
     },
     {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686643"
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441515"
+    },
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6326337"
     },
     {
      "name": "고려대 경영CDC",
@@ -1427,14 +1456,6 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b08cf562132e371725c6ec3"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441515"
-    },
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6326337"
     }
    ],
    "first_seen": "2026-11-27",
@@ -1447,7 +1468,7 @@
    "url": "https://linkareer.com/activity/339219",
    "deadline": "2026-12-31",
    "deadline_note": null,
-   "posted": "2026-06-04",
+   "posted": "2026-10-06",
    "intern": true,
    "category": "회계법인·FAS",
    "extra": "전체 전체 전체 전체",
@@ -1461,16 +1482,16 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55211113"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/575042"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50114908"
     },
     {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6294196"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/575042"
     }
    ],
    "first_seen": "2026-11-07",
@@ -1493,6 +1514,10 @@
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655141"
     },
     {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421333"
+    },
+    {
      "name": "고려대 경영CDC",
      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14949"
     },
@@ -1503,10 +1528,6 @@
     {
      "name": "캐치",
      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583609"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421333"
     }
    ],
    "first_seen": "2026-11-24",
@@ -1568,11 +1589,11 @@
   {
    "source": "링커리어",
    "company": "매쉬업벤처스",
-   "title": "[매쉬업벤처스] 마케터 겨울방학 인턴 채용(전환형, 졸업 예정자)",
+   "title": "[매쉬업벤처스] 마케터 인턴 (전환형, 졸업예정자)",
    "url": "https://linkareer.com/activity/365875",
    "deadline": "2027-02-18",
    "deadline_note": null,
-   "posted": "2026-11-26",
+   "posted": null,
    "intern": true,
    "category": "VC",
    "extra": "마케팅기획/전략",
@@ -1580,14 +1601,6 @@
     {
      "name": "링커리어",
      "url": "https://linkareer.com/activity/365875"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675313"
-    },
-    {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14945"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1659,7 +1672,7 @@
    "posted": "2026-11-19",
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 용산구 경력무관 대졸↑ 인턴직 비서 , 법무 , 자료입력 , 자료조사 , OA 외 수정일 26/11/19",
+   "extra": "서울 용산구 경력무관 대졸↑ 인턴직 비서 , 사무보조 , 사무행정 , 서류관리 , 자료입력 외 수정일 26/11/19",
    "sources": [
     {
      "name": "사람인",
@@ -1672,6 +1685,26 @@
    ],
    "first_seen": "2026-11-20",
    "is_new": false
+  },
+  {
+   "source": "잡코리아",
+   "company": "Forvis Mazars 새빛",
+   "title": "Business Support, GA Intern",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50389791",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "재택/원격근무 가능 | 스크랩 | Business Support, GA Intern | 새빛회계법인 | 서울 용산구 | 회계·세무·법무, 총무, 세무담당자, 감사 | 홈페이지 지원 | 경력무관 | • | 재택근무",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50389791"
+    }
+   ],
+   "first_seen": "2026-12-03",
+   "is_new": true
   },
   {
    "source": "슈퍼루키",
@@ -1798,30 +1831,6 @@
    "is_new": false
   },
   {
-   "source": "자소설닷컴",
-   "company": "은행권청년창업재단",
-   "title": "2027년 상반기 디캠프 인턴 채용",
-   "url": "https://jasoseol.com/recruit/107303",
-   "deadline": "2026-12-02",
-   "deadline_note": null,
-   "posted": "2026-11-18",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "",
-   "sources": [
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107303"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/582904"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
    "source": "사람인",
    "company": "에셋플러스자산운용",
    "title": "운용지원 및 총무 직무 직원 채용 공고(경력 우대/신입 가능)",
@@ -1867,7 +1876,7 @@
    "title": "준법감시본부 인턴십(체험형인턴)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705963",
    "deadline": null,
-   "deadline_note": "내일마감",
+   "deadline_note": "오늘마감",
    "posted": null,
    "intern": false,
    "category": "증권·IB",
@@ -1886,6 +1895,26 @@
    "is_new": true
   },
   {
+   "source": "잡코리아",
+   "company": "DB증권",
+   "title": "[DB증권] 디지털영업본부 디지털Biz팀 인턴십(체험형 인턴) 모집",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478592",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "증권·IB",
+   "extra": "신입 지원 가능 | 스크랩 | [DB증권] 디지털영업본부 디지털Biz팀 인턴십(체험형 인턴) 모집 | 디비증권㈜ | DB그룹 | 서울 영등포구 | 증권·보험·카드, 온라인마케터 | 즉시 지원 | 신입",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478592"
+    }
+   ],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
    "source": "사람인",
    "company": "다날투자파트너스",
    "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
@@ -1895,7 +1924,7 @@
    "posted": null,
    "intern": false,
    "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자심사 , 엑셀러레이팅 , 신사업발굴 , 트렌드분석 외 등록일 26/11/13",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자자산 , 사업제휴 , 시장조사 , 신사업발굴 외 등록일 26/11/13",
    "sources": [
     {
      "name": "사람인",
@@ -1975,22 +2004,202 @@
   },
   {
    "source": "사람인",
-   "company": "(재)자동차손해배상진흥원",
-   "title": "자동차손해배상진흥원 정규직/전문직/청년인턴 채용 공고",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690086",
-   "deadline": "2026-12-17",
+   "company": "아이비커리어",
+   "title": "[여의도/인턴] KIS자산평가 펀드&인덱스실 파견인턴 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743115",
+   "deadline": "2026-12-18",
    "deadline_note": null,
    "posted": null,
    "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 영등포구 신입·경력 학력무관 정규직·기간제 사무직 , 사무행정 , 사무보조 , SQL , Python 외 수정일 26/11/30",
+   "category": "신용평가",
+   "extra": "서울 영등포구 경력무관 학력무관 파견직 경리 , 경리사무원 , 전산회계 , AICPA , CFA 외 등록일 26/12/03",
    "sources": [
     {
      "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690086"
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743115"
     }
    ],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "source": "사람인",
+   "company": "아이비커리어",
+   "title": "[여의도/인턴] KIS자산평가 경영기획실 파견인턴 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502990",
+   "deadline": null,
+   "deadline_note": "채용시",
+   "posted": null,
+   "intern": false,
+   "category": "신용평가",
+   "extra": "서울 영등포구 경력무관 학력무관 파견직 경리 , 경리사무원 , 전산회계 , AICPA , CFA 외 등록일 26/11/06",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502990"
+    }
+   ],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "source": "잡코리아",
+   "company": "아이피시",
+   "title": "[종각/3개월/휴학/졸업예정]미래에셋자산운용 사무직 채용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433139",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "자산운용",
+   "extra": "인턴 채용 진행중 | 스크랩 | [종각/3개월/휴학/졸업예정]미래에셋자산운용 사무직 채용 | ㈜아이피시 | 서울 종로구 | 증권·보험·카드, 경영지원, 사무담당자, 비서 | 월급 ~210만원 | 즉시 지원 | 경력무관 | • | 경조사 지원 | , | 4대보험 | , | 퇴직금 | , | 휴가제도 | , | 탕비실",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433139"
+    }
+   ],
+   "first_seen": "2026-11-26",
+   "is_new": false
+  },
+  {
+   "source": "잡코리아",
+   "company": "골드스톤파트너스",
+   "title": "골드스톤파트너스 채용연계형 인턴(투자 심사 및 리서치 파트) 모집",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359350",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "VC",
+   "extra": "신입 지원 가능 | 스크랩 | 골드스톤파트너스 채용연계형 인턴(투자 심사 및 리서치 파트) 모집 | 골드스톤파트너스 | 서울 강남구 | 은행·금융, 애널리스트 | 즉시 지원 | 신입",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359350"
+    }
+   ],
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "잡코리아",
+   "company": "엣지컨설팅",
+   "title": "공공기관 경영평가 정책연구 인턴 연구원 모집(정규직 전환 가능)",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394140",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "컨설팅",
+   "extra": "스크랩 | 공공기관 경영평가 정책연구 인턴 연구원 모집(정규직 전환 가능) | ㈜엣지컨설팅 | 서울 강서구 | 컨설팅·연구·조사, 컨설턴트, 경영지원 | 연봉 3,000만원~ | 즉시 지원 | 경력무관",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394140"
+    }
+   ],
+   "first_seen": "2026-11-20",
+   "is_new": false
+  },
+  {
+   "source": "피플앤잡",
+   "company": "Simon-Kucher & Partners",
+   "title": "Healthcare & Life Sciences 정규직 전환형 인턴, Simon-Kucher Korea",
+   "url": "https://www.peoplenjob.com/jobs/6325277",
+   "deadline": "2026-12-18",
+   "deadline_note": null,
+   "posted": "2026-11-25",
+   "intern": false,
+   "category": "컨설팅",
+   "extra": "서울 인턴.신입 11.25 ~ 12.18",
+   "sources": [
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6325277"
+    }
+   ],
+   "first_seen": "2026-11-26",
+   "is_new": false
+  },
+  {
+   "source": "피플앤잡",
+   "company": "HSBC은행",
+   "title": "[HSBC은행] 증권관리부 인턴 (6M)",
+   "url": "https://www.peoplenjob.com/jobs/6319650",
+   "deadline": "2026-12-16",
+   "deadline_note": null,
+   "posted": "2026-11-16",
+   "intern": false,
+   "category": "외국계 금융",
+   "extra": "서울 인턴.신입 11.16 ~ 12.16",
+   "sources": [
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6319650"
+    }
+   ],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "source": "피플앤잡",
+   "company": "Hebronstar",
+   "title": "[Hebronstar] 전략컨설팅펌 (Research Assistant) 채용",
+   "url": "https://www.peoplenjob.com/jobs/6303238",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-21",
+   "intern": false,
+   "category": "컨설팅",
+   "extra": "서울 강남 인턴.신입 10.21 ~ 채용시",
+   "sources": [
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6303238"
+    }
+   ],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "피플앤잡",
+   "company": "Bain & Company",
+   "title": "[Bain & Company] Associate, Recruiting",
+   "url": "https://www.peoplenjob.com/jobs/6328704",
+   "deadline": "2026-12-11",
+   "deadline_note": null,
+   "posted": "2026-12-01",
+   "intern": false,
+   "category": "컨설팅",
+   "extra": "서울 중구 인턴.신입 12.01 ~ 12.11",
+   "sources": [
+    {
+     "name": "피플앤잡",
+     "url": "https://www.peoplenjob.com/jobs/6328704"
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "is_new": true
+  },
+  {
+   "source": "벤처투자포털",
+   "company": "안다아시아벤처스",
+   "title": "[안다아시아벤처스] 관리 부문(인턴) 채용 공고",
+   "url": "https://www.vcs.go.kr/web/portal/recruitment/view/5f5ae74cee2611f1a4b6f220ef0ee4a5/all",
+   "deadline": "2027-01-31",
+   "deadline_note": null,
+   "posted": "2026-12-02",
+   "intern": false,
+   "category": "VC",
+   "extra": "VC 투자사",
+   "sources": [
+    {
+     "name": "벤처투자포털",
+     "url": "https://www.vcs.go.kr/web/portal/recruitment/view/5f5ae74cee2611f1a4b6f220ef0ee4a5/all"
+    }
+   ],
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
@@ -2255,35 +2464,6 @@
   },
   {
    "source": "캐치",
-   "company": "유진자산운용",
-   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585136",
-   "deadline": "2026-12-07",
-   "deadline_note": null,
-   "posted": "2026-12-01",
-   "intern": true,
-   "category": "자산운용",
-   "extra": "",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585136"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472270"
-    },
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43358"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-12-02",
-   "is_new": true
-  },
-  {
-   "source": "캐치",
    "company": "SC제일은행",
    "title": "Coverage Banking Internship Programme Korea 2027 채용",
    "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574586",
@@ -2344,174 +2524,6 @@
    "carried": true,
    "first_seen": "2026-11-07",
    "is_new": false
-  },
-  {
-   "source": "잡코리아",
-   "company": "아이피시",
-   "title": "[종각/3개월/휴학/졸업예정]미래에셋자산운용 사무직 채용",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433139",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": null,
-   "intern": true,
-   "category": "자산운용",
-   "extra": "",
-   "sources": [
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433139"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-26",
-   "is_new": false
-  },
-  {
-   "source": "잡코리아",
-   "company": "골드스톤파트너스",
-   "title": "골드스톤파트너스 채용연계형 인턴(투자 심사 및 리서치 파트) 모집",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359350",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": null,
-   "intern": true,
-   "category": "VC",
-   "extra": "",
-   "sources": [
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359350"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "source": "잡코리아",
-   "company": "엣지컨설팅",
-   "title": "공공기관 경영평가 정책연구 인턴 연구원 모집(정규직 전환 가능)",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394140",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": null,
-   "intern": true,
-   "category": "컨설팅",
-   "extra": "",
-   "sources": [
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394140"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "source": "잡코리아",
-   "company": "재단법인 은행권청년창업재단",
-   "title": "[은행권청년창업재단] 2027년 상반기 디캠프 인턴 채용",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392494",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": null,
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "",
-   "sources": [
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392494"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "피플앤잡",
-   "company": "Simon-Kucher & Partners",
-   "title": "Healthcare & Life Sciences 정규직 전환형 인턴, Simon-Kucher Korea",
-   "url": "https://www.peoplenjob.com/jobs/6325277",
-   "deadline": "2026-12-18",
-   "deadline_note": null,
-   "posted": "2026-11-25",
-   "intern": true,
-   "category": "컨설팅",
-   "extra": "",
-   "sources": [
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6325277"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-26",
-   "is_new": false
-  },
-  {
-   "source": "피플앤잡",
-   "company": "HSBC은행",
-   "title": "[HSBC은행] 증권관리부 인턴 (6M)",
-   "url": "https://www.peoplenjob.com/jobs/6319650",
-   "deadline": "2026-12-16",
-   "deadline_note": null,
-   "posted": "2026-11-16",
-   "intern": true,
-   "category": "외국계 금융",
-   "extra": "",
-   "sources": [
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6319650"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "피플앤잡",
-   "company": "Hebronstar",
-   "title": "[Hebronstar] 전략컨설팅펌 (Research Assistant) 채용",
-   "url": "https://www.peoplenjob.com/jobs/6303238",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-21",
-   "intern": true,
-   "category": "컨설팅",
-   "extra": "",
-   "sources": [
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6303238"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "피플앤잡",
-   "company": "Bain & Company",
-   "title": "[Bain & Company] Associate, Recruiting",
-   "url": "https://www.peoplenjob.com/jobs/6328704",
-   "deadline": "2026-12-11",
-   "deadline_note": null,
-   "posted": "2026-12-01",
-   "intern": true,
-   "category": "컨설팅",
-   "extra": "",
-   "sources": [
-    {
-     "name": "피플앤잡",
-     "url": "https://www.peoplenjob.com/jobs/6328704"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-12-01",
-   "is_new": true
   },
   {
    "source": "금융투자협회",
