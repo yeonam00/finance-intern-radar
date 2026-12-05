@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 04:50",
+ "generated_at": "2026-12-05 13:17",
  "today": "2026-12-05",
  "runner": "GitHub 서버",
  "status": [
@@ -7,14 +7,14 @@
    "name": "링커리어",
    "ok": true,
    "fetched": 1048,
-   "sec": 83.2,
+   "sec": 81.9,
    "kept": 51
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 285,
-   "sec": 15.4,
+   "sec": 6.4,
    "kept": 4
   },
   {
@@ -28,44 +28,46 @@
   },
   {
    "name": "원티드",
-   "ok": true,
-   "fetched": 1437,
-   "sec": 127.1,
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
+   "fetched": 0,
+   "sec": 0.3,
+   "carried": 0,
    "kept": 0
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 988,
-   "sec": 50.2,
+   "fetched": 983,
+   "sec": 47.8,
    "kept": 38
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 233,
-   "sec": 24.7,
+   "fetched": 234,
+   "sec": 22.3,
    "kept": 33
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 508,
-   "sec": 30.0,
+   "fetched": 513,
+   "sec": 29.3,
    "kept": 17
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 51,
-   "sec": 14.8,
+   "sec": 14.1,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 88,
-   "sec": 12.9,
+   "sec": 11.8,
    "kept": 3
   },
   {
@@ -73,7 +75,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 130.5,
+   "sec": 132.7,
    "carried": 32,
    "kept": 32
   },
@@ -88,14 +90,14 @@
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 44.6,
+   "sec": 41.7,
    "kept": 15
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 19,
-   "sec": 70.2,
+   "sec": 70.0,
    "kept": 3
   }
  ],
@@ -1952,30 +1954,6 @@
   },
   {
    "source": "사람인",
-   "company": "다날투자파트너스",
-   "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758",
-   "deadline": "2026-12-13",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자자산 , 엑셀러레이팅 , 신사업발굴 , 트렌드분석 외 등록일 26/11/13",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362095"
-    }
-   ],
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "source": "사람인",
    "company": "우리자산신탁",
    "title": "채용연계형 인턴 모집 공고",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745811",
@@ -1996,6 +1974,30 @@
   },
   {
    "source": "사람인",
+   "company": "다날투자파트너스",
+   "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758",
+   "deadline": "2026-12-13",
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "VC",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자자산 , 투자검토 , 엑셀러레이팅 , 신사업발굴 외 등록일 26/11/13",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362095"
+    }
+   ],
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "사람인",
    "company": "삼성생명금융서비스",
    "title": "삼성생명 금융서비스(주) 인턴십 모집",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094",
@@ -2004,7 +2006,7 @@
    "posted": null,
    "intern": false,
    "category": "은행·보험·기타",
-   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 증권사 , 투자자문사 외 등록일 26/12/03",
+   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 손해보험사 , 증권사 외 등록일 26/12/03",
    "sources": [
     {
      "name": "사람인",
