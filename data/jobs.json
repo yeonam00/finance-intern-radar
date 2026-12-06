@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 08:05",
+ "generated_at": "2026-12-06 12:59",
  "today": "2026-12-06",
  "runner": "GitHub 서버",
  "status": [
@@ -7,14 +7,14 @@
    "name": "링커리어",
    "ok": true,
    "fetched": 1043,
-   "sec": 74.5,
+   "sec": 82.5,
    "kept": 50
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 283,
-   "sec": 9.2,
+   "sec": 4.4,
    "kept": 4
   },
   {
@@ -22,52 +22,50 @@
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
    "fetched": 0,
-   "sec": 0.5,
+   "sec": 0.4,
    "carried": 27,
    "kept": 27
   },
   {
    "name": "원티드",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
-   "fetched": 0,
-   "sec": 0.2,
-   "carried": 0,
+   "ok": true,
+   "fetched": 1412,
+   "sec": 129.2,
    "kept": 0
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 983,
-   "sec": 52.1,
+   "fetched": 981,
+   "sec": 52.0,
    "kept": 37
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 234,
-   "sec": 22.1,
+   "fetched": 235,
+   "sec": 23.4,
    "kept": 32
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 503,
-   "sec": 28.9,
+   "fetched": 505,
+   "sec": 30.6,
    "kept": 17
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 51,
-   "sec": 14.0,
+   "sec": 13.9,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 87,
-   "sec": 10.9,
+   "sec": 13.5,
    "kept": 3
   },
   {
@@ -75,7 +73,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.3,
+   "sec": 130.7,
    "carried": 32,
    "kept": 32
   },
@@ -83,21 +81,21 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 51,
-   "sec": 3.3,
+   "sec": 3.5,
    "kept": 16
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 41.1,
+   "sec": 43.0,
    "kept": 16
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 18,
-   "sec": 71.9,
+   "sec": 68.8,
    "kept": 3
   }
  ],
@@ -1954,7 +1952,7 @@
    "posted": null,
    "intern": false,
    "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자자산 , 투자검토 , 엑셀러레이팅 , 신사업발굴 외 등록일 26/11/13",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자검토 , 투자자산 , 엑셀러레이팅 , 신사업발굴 외 등록일 26/11/13",
    "sources": [
     {
      "name": "사람인",
@@ -1978,7 +1976,7 @@
    "posted": null,
    "intern": false,
    "category": "은행·보험·기타",
-   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 손해보험사 , 증권사 외 등록일 26/12/03",
+   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 증권사 , 투자자문사 외 등록일 26/12/03",
    "sources": [
     {
      "name": "사람인",
