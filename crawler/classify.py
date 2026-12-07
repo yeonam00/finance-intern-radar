@@ -106,7 +106,7 @@ PUBLIC = re.compile(
 )
 
 OTHER_FIN = re.compile(
-    r"은행|(?<![A-Za-z])bank(?![A-Za-z])|카카오뱅크|토스뱅크|케이뱅크|보험|생명(?!공학|과학|연구)|손해|화재|(?<!명함)카드|캐피탈|capital|저축은행|금융|finance|financial|"
+    r"은행|(?<![A-Za-z])bank(?![A-Za-z])|카카오뱅크|토스뱅크|케이뱅크|보험|생명(?!공학|과학|연구)|손해|(?<!문)화재(?!단)|(?<!명함)카드|캐피탈|capital|저축은행|금융|finance|financial|"
     r"신탁|금융\s*지주|핀테크|fintech|페이먼츠|자산\s*관리|wealth|PB\s*(센터|팀|사업)|프라이빗\s*뱅킹",
     re.I,
 )
