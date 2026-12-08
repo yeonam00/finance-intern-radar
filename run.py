@@ -61,6 +61,8 @@ CLOSED_RE = re.compile(r"마감\s*완료|\[\s*마감\s*\]|\(\s*마감\s*\)|접�
 
 
 NOT_INTERN_TITLE = re.compile(r"경력직|정직원|정규직원|경력\s*(사원|채용|모집)|운용역|세무대리인")
+# 피플앤잡의 경력 구분 '인턴.신입'은 신입·경력 공고에도 붙어서 인턴 근거로 쓰지 않는다
+CAREER_LEVEL_LABEL = re.compile(r"인턴\.신입")
 
 
 # 금투협처럼 영문 약어를 한글 음차로 적는 경우 (케이비자산운용 → KB자산운용)
@@ -73,7 +75,7 @@ def canon_company(s):
     for pat, name in COMPANY_ALIASES:
         if re.search(pat, s or "", re.I):
             return name
-    s = re.sub(r"\s*(\(주\)|㈜|주식회사|\(유\)|유한회사)\s*", "", s or "").strip()
+    s = re.sub(r"\s*(\(주\)|㈜|주식회사|\(유\)|유한회사|\(재\)|재단법인|\(사\)|사단법인)\s*", "", s or "").strip()
     for ko, en in HANGUL_ABBR:
         if s.startswith(ko) and re.match(r"(증권|자산운용|투자증권|캐피탈|인베스트|생명|손해|은행|금융|자산)", s[len(ko):]):
             return en + s[len(ko):]
@@ -102,6 +104,7 @@ def norm_title(title, company):
     # 제목 앞의 [회사명] 같은 태그 제거
     t = re.sub(r"^\s*(\[[^\]]*\]\s*)+", "", t)
     t = re.sub(r"\(\s*~?[^)]*(마감|까지|~)[^)]*\)", "", t)
+    t = re.sub(r"\(주\)|㈜", "", t)
     t = re.sub(r"[^0-9a-z가-힣]", "", t.lower())
     c = norm_company(company)
     if c and t.startswith(c):
@@ -208,7 +211,7 @@ def main():
     for j in raw:
         intern = j["intern"] or is_intern(j["title"]) or (
             # 고용형태 칸에만 '인턴'이 있고 제목은 경력직/정직원이면 제외
-            is_intern(j["extra"]) and not NOT_INTERN_TITLE.search(j["title"]))
+            is_intern(CAREER_LEVEL_LABEL.sub("", j["extra"])) and not NOT_INTERN_TITLE.search(j["title"]))
         if not intern:
             continue
         cat = classify(j["company"], j["title"], SOURCE_HINT.get(j["source"]))
