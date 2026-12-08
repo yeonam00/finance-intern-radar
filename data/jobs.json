@@ -1,97 +1,103 @@
 {
- "generated_at": "2026-12-09 04:41",
+ "generated_at": "2026-12-09 07:29",
  "today": "2026-12-09",
- "runner": "로컬 PC",
+ "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
    "fetched": 1031,
-   "sec": 59.3,
+   "sec": 64.7,
    "kept": 51
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 278,
-   "sec": 8.2,
+   "sec": 10.3,
    "kept": 2
   },
   {
    "name": "캐치",
-   "ok": true,
-   "fetched": 783,
-   "sec": 10.5,
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
+   "fetched": 0,
+   "sec": 0.5,
+   "carried": 30,
    "kept": 30
   },
   {
    "name": "원티드",
-   "ok": true,
-   "fetched": 1400,
-   "sec": 98.1,
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
+   "fetched": 0,
+   "sec": 0.2,
+   "carried": 0,
    "kept": 0
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 981,
-   "sec": 46.0,
+   "fetched": 980,
+   "sec": 47.9,
    "kept": 33
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 235,
-   "sec": 21.2,
+   "fetched": 237,
+   "sec": 21.8,
    "kept": 31
   },
   {
    "name": "피플앤잡",
    "ok": true,
    "fetched": 490,
-   "sec": 27.5,
+   "sec": 27.7,
    "kept": 14
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 49,
-   "sec": 11.1,
+   "sec": 11.4,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 83,
-   "sec": 8.6,
+   "sec": 10.3,
    "kept": 3
   },
   {
    "name": "금융투자협회",
-   "ok": true,
-   "fetched": 69,
-   "sec": 14.6,
-   "kept": 29
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
+   "fetched": 0,
+   "sec": 131.8,
+   "carried": 29,
+   "kept": 28
   },
   {
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 53,
-   "sec": 2.3,
+   "sec": 3.2,
    "kept": 17
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 48.1,
+   "sec": 40.6,
    "kept": 15
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 19,
-   "sec": 79.2,
+   "sec": 69.4,
    "kept": 3
   }
  ],
@@ -177,16 +183,16 @@
      "url": "https://linkareer.com/activity/369992"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/586016"
-    },
-    {
      "name": "피플앤잡",
      "url": "https://www.peoplenjob.com/jobs/6333314"
     },
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b17b342cdbbe86ea9488362"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/586016"
     }
    ],
    "first_seen": "2026-12-09",
@@ -313,10 +319,6 @@
      "url": "https://linkareer.com/activity/366700"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583736"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658928"
     },
@@ -327,6 +329,10 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b0533dfc9077b22d80bf6b2"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583736"
     }
    ],
    "first_seen": "2026-11-24",
@@ -413,26 +419,6 @@
    "is_new": false
   },
   {
-   "source": "캐치",
-   "company": "삼일PwC",
-   "title": "㈜피더블유씨비즈니스서비스 IR·PR 컨설턴트 인턴 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/568805",
-   "deadline": "2027-01-01",
-   "deadline_note": "채용시 마감",
-   "posted": "2026-08-31",
-   "intern": true,
-   "category": "회계법인·FAS",
-   "extra": "인턴 재무/세무/IR",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/568805"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
    "source": "사람인",
    "company": "삼일PwC",
    "title": "[삼일회계법인] AX Node XBRL센터 - 신입 채용",
@@ -450,6 +436,27 @@
     }
    ],
    "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "캐치",
+   "company": "삼일PwC",
+   "title": "㈜피더블유씨비즈니스서비스 IR·PR 컨설턴트 인턴 채용",
+   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/568805",
+   "deadline": "2027-01-01",
+   "deadline_note": "채용시 마감",
+   "posted": "2026-08-31",
+   "intern": true,
+   "category": "회계법인·FAS",
+   "extra": "",
+   "sources": [
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/568805"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -633,12 +640,12 @@
      "url": "https://linkareer.com/activity/369665"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585703"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487276"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585703"
     }
    ],
    "first_seen": "2026-12-04",
@@ -661,10 +668,6 @@
      "url": "https://linkareer.com/activity/369470"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585862"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784591"
     },
@@ -675,6 +678,10 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b178f0e40a7645005212162"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585862"
     }
    ],
    "first_seen": "2026-12-08",
@@ -745,16 +752,16 @@
      "url": "https://linkareer.com/activity/368528"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585218"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732625"
     },
     {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471884"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585218"
     }
    ],
    "first_seen": "2026-12-02",
@@ -777,12 +784,12 @@
      "url": "https://linkareer.com/activity/369662"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585836"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776518"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585836"
     }
    ],
    "first_seen": "2026-12-08",
@@ -805,12 +812,12 @@
      "url": "https://linkareer.com/activity/364100"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/580958"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654338"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/580958"
     }
    ],
    "first_seen": "2026-11-16",
@@ -853,12 +860,12 @@
      "url": "https://linkareer.com/activity/369371"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585692"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745811"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585692"
     },
     {
      "name": "금융투자협회",
@@ -905,16 +912,16 @@
      "url": "https://linkareer.com/activity/369109"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585602"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755793"
     },
     {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486225"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585602"
     }
    ],
    "first_seen": "2026-12-04",
@@ -965,12 +972,12 @@
      "url": "https://jasoseol.com/recruit/107488"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585159"
-    },
-    {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b0f9ace2d46e812bc224f32"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585159"
     }
    ],
    "first_seen": "2026-12-02",
@@ -993,12 +1000,12 @@
      "url": "https://linkareer.com/activity/367699"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584717"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445231"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584717"
     }
    ],
    "first_seen": "2026-11-27",
@@ -1065,16 +1072,16 @@
      "url": "https://linkareer.com/activity/368380"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585034"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55723007"
     },
     {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463925"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585034"
     }
    ],
    "first_seen": "2026-12-02",
@@ -1261,12 +1268,12 @@
      "url": "https://linkareer.com/activity/367629"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584475"
-    },
-    {
      "name": "잡알리오",
      "url": "https://job.alio.go.kr/recruitview.do?idx=307547"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584475"
     }
    ],
    "first_seen": "2026-11-27",
@@ -1349,10 +1356,6 @@
      "url": "https://linkareer.com/activity/366358"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583523"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647756"
     },
@@ -1367,6 +1370,10 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6b03e747dc6d1f56fd435cc3"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583523"
     }
    ],
    "first_seen": "2026-11-24",
@@ -1389,10 +1396,6 @@
      "url": "https://linkareer.com/activity/365735"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583121"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620831"
     },
@@ -1411,6 +1414,10 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6afea100255b897db76acb73"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583121"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1433,10 +1440,6 @@
      "url": "https://linkareer.com/activity/365722"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583109"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620361"
     },
@@ -1451,6 +1454,10 @@
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6afe9bb969f2e4413c5dd662"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583109"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1521,42 +1528,6 @@
    "is_new": false
   },
   {
-   "source": "캐치",
-   "company": "딜로이트 안진",
-   "title": "[딜로이트 안진회계법인] 회계감사부문 행정지원인턴",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583609",
-   "deadline": "2026-12-21",
-   "deadline_note": null,
-   "posted": "2026-11-24",
-   "intern": false,
-   "category": "회계법인·FAS",
-   "extra": "계약직 사무/총무/법무, 사무보조/문서작성",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583609"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655141"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421333"
-    },
-    {
-     "name": "고려대 경영CDC",
-     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14949"
-    },
-    {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b04ebcf244d0852864c78b2"
-    }
-   ],
-   "first_seen": "2026-11-24",
-   "is_new": false
-  },
-  {
    "source": "사람인",
    "company": "딜로이트 안진",
    "title": "[딜로이트 안진회계법인] 회계감사부문 국제통상그룹 인턴",
@@ -1583,6 +1554,42 @@
    ],
    "first_seen": "2026-12-04",
    "is_new": true
+  },
+  {
+   "source": "사람인",
+   "company": "딜로이트 안진",
+   "title": "[딜로이트 안진회계법인] 회계감사부문 행정지원인턴",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655141",
+   "deadline": "2026-12-21",
+   "deadline_note": null,
+   "posted": "2026-11-27",
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "서울 영등포구 신입 대졸↑ 인턴직 총무 , 사무보조 , 사무행정 , 회계법인 등록일 26/11/24",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655141"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421333"
+    },
+    {
+     "name": "고려대 경영CDC",
+     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=14949"
+    },
+    {
+     "name": "슈퍼루키",
+     "url": "https://www.superookie.com/jobs/6b04ebcf244d0852864c78b2"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583609"
+    }
+   ],
+   "first_seen": "2026-11-24",
+   "is_new": false
   },
   {
    "source": "링커리어",
@@ -1649,40 +1656,40 @@
      "url": "https://linkareer.com/activity/365361"
     },
     {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/582808"
-    },
-    {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608027"
     },
     {
      "name": "슈퍼루키",
      "url": "https://www.superookie.com/jobs/6afd2bd0c0c5451edd2874d4"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/582808"
     }
    ],
    "first_seen": "2026-11-19",
    "is_new": false
   },
   {
-   "source": "캐치",
+   "source": "사람인",
    "company": "Forvis Mazars 새빛",
    "title": "[포비스 마자르 새빛회계법인] 회계아웃소싱팀 Cosec Intern 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583116",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620705",
    "deadline": "2026-12-19",
    "deadline_note": "채용시 마감",
    "posted": "2026-11-19",
-   "intern": true,
+   "intern": false,
    "category": "회계법인·FAS",
-   "extra": "인턴 사무/총무/법무",
+   "extra": "서울 용산구 경력무관 대졸↑ 인턴직 비서 , 법무 , 자료입력 , 자료조사 , OA 외 수정일 26/11/19",
    "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583116"
-    },
     {
      "name": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620705"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583116"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1833,90 +1840,6 @@
    "is_new": false
   },
   {
-   "source": "캐치",
-   "company": "삼성생명금융서비스",
-   "title": "삼성생명금융서비스 인턴십 2기 모집",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585856",
-   "deadline": "2026-12-23",
-   "deadline_note": "채용시 마감",
-   "posted": "2026-12-08",
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "인턴/계약직/교육생 경영분석/컨설턴트 즉시지원",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585856"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094"
-    }
-   ],
-   "first_seen": "2026-12-09",
-   "is_new": true
-  },
-  {
-   "source": "캐치",
-   "company": "SC제일은행",
-   "title": "Coverage Banking Internship Programme Korea 2027 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574586",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "posted": "2026-10-01",
-   "intern": true,
-   "category": "외국계 금융",
-   "extra": "인턴 기획/전략/경영, 일반영업 은행·금융",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574586"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "캐치",
-   "company": "SC제일은행",
-   "title": "Global Markets Internship Programme Korea 2027 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574584",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "posted": "2026-10-01",
-   "intern": true,
-   "category": "외국계 금융",
-   "extra": "인턴 설문/통계/리서치, 증권/투자/펀드/외환 은행·금융",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574584"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "캐치",
-   "company": "SC제일은행",
-   "title": "Mergers & Acquisitions Corporate & Investment Banking Internship 채용",
-   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574583",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "posted": "2026-10-01",
-   "intern": true,
-   "category": "외국계 금융",
-   "extra": "인턴 기획/전략/경영 은행·금융",
-   "sources": [
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574583"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
    "source": "사람인",
    "company": "에스더블유인베스트먼트",
    "title": "㈜에스더블유인베스트먼트(신기술사업금융) 투자부문 인턴 채용",
@@ -1979,6 +1902,30 @@
    ],
    "first_seen": "2026-11-16",
    "is_new": false
+  },
+  {
+   "source": "사람인",
+   "company": "삼성생명금융서비스",
+   "title": "삼성생명 금융서비스(주) 인턴십 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094",
+   "deadline": "2026-12-23",
+   "deadline_note": "채용시 마감",
+   "posted": "2026-12-08",
+   "intern": false,
+   "category": "은행·보험·기타",
+   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 손해보험사 , 증권사 외 등록일 26/12/03",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585856"
+    }
+   ],
+   "first_seen": "2026-12-09",
+   "is_new": true
   },
   {
    "source": "사람인",
@@ -2222,566 +2169,6 @@
     }
    ],
    "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "리딩자산운용",
-   "title": "[리딩자산운용] 체험형 인턴 채용(3개월)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43431",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-12-07",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43431"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": true
-  },
-  {
-   "source": "금융투자협회",
-   "company": "IBK자산운용",
-   "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-12-03",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": true
-  },
-  {
-   "source": "금융투자협회",
-   "company": "서스틴베스트",
-   "title": "[서스틴베스트] 2027년 정기주주총회 시즌 의안분석 인턴 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-12-03",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": true
-  },
-  {
-   "source": "금융투자협회",
-   "company": "씨스퀘어자산운용",
-   "title": "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-12-01",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "코리아에셋투자증권",
-   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-12-01",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "트러스톤자산운용",
-   "title": "트러스톤자산운용(주) 동계 체험형 인턴 채용공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43289",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-25",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43289"
-    }
-   ],
-   "first_seen": "2026-11-26",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "브레인자산운용",
-   "title": "[케이와이프라이빗에쿼티] 운용팀 체험형 인턴 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-25",
-   "intern": false,
-   "category": "PE",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284"
-    }
-   ],
-   "first_seen": "2026-11-25",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "로버스트자산운용",
-   "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용(~12/09까지)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249",
-   "deadline": "2026-12-09",
-   "deadline_note": null,
-   "posted": "2026-11-23",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249"
-    }
-   ],
-   "first_seen": "2026-11-24",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "하나자산운용",
-   "title": "[하나자산운용] 채권운용본부 채권운용2팀 인턴 채용 (육휴대체인력)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-20",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "하나자산운용",
-   "title": "[하나자산운용] 글로벌멀티에셋운용본부 멀티에셋솔루션팀 인턴",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42668",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-14",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42668"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "카카오페이증권",
-   "title": "[인턴십] 컴플라이언스(체험형)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-18",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한국투자증권",
-   "title": "[한국투자증권] 리서치본부 인턴 모집 (자산배분/ETF RA)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-17",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한국투자증권",
-   "title": "[한국투자증권] 리서치본부 인턴 모집(해외 대체투자 RA)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43127",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-12",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43127"
-    }
-   ],
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한국투자증권",
-   "title": "(기존 공고 연장) [한국투자증권] eBiz본부 MTS기획부 인턴 모집",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42677",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-15",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42677"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한국자산평가",
-   "title": "[한국자산평가][솔루션, 컨설팅] 경력 및 신입(인턴)직원 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-16",
-   "intern": false,
-   "category": "신용평가",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한국자산평가",
-   "title": "[한국자산평가][대체평가1,2사업본부] 경력 및 신입(인턴) 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43069",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-09",
-   "intern": false,
-   "category": "신용평가",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43069"
-    }
-   ],
-   "first_seen": "2026-12-09",
-   "is_new": true
-  },
-  {
-   "source": "금융투자협회",
-   "company": "카디안자산운용",
-   "title": "[카디안자산운용] 주식운용본부 인턴 채용 (2027년 상반기)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-13",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134"
-    }
-   ],
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "미래에셋자산운용",
-   "title": "[미래에셋자산운용] IT본부 보안인프라팀 신입(정규직 전환형 인턴사원) 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43011",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-05",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43011"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "미래에셋자산운용",
-   "title": "[미래에셋자산운용] 디지털마케팅부문 마케팅지원팀 신입(정규직 전환형 인턴사원) 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42703",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-16",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42703"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "미래에셋자산운용",
-   "title": "[미래에셋자산운용] AI금융공학운용부문 AI퀀트운용본부 신입(정규직 전환형 인턴사원) 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42702",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-16",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42702"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "미래에셋자산운용",
-   "title": "[미래에셋자산운용] 주식운용부문 신입(정규직 전환형 인턴사원) 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42701",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-16",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42701"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "알파자산운용",
-   "title": "[알파자산운용] PE본부 채용전환용 인턴 채용공고(~채용 시까지)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42934",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-30",
-   "intern": false,
-   "category": "PE",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42934"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한양증권",
-   "title": "[한양증권] 리서치센터 인턴 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42799",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-22",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42799"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한양증권",
-   "title": "[한양증권] 채권부 인턴사원 채용공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42791",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-22",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42791"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "한양증권",
-   "title": "[한양증권] 자본시장본부 신입(채용연계형 인턴) 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42672",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-14",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42672"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "와이드크릭자산운용",
-   "title": "와이드크릭자산운용 투자운용본부 단기 아르바이트(인턴) 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42765",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-20",
-   "intern": false,
-   "category": "자산운용",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42765"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "신한투자증권",
-   "title": "[신한투자증권] 리서치본부 RA 공개채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42825",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-10-23",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42825"
-    }
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "source": "금융투자협회",
-   "company": "레드포인트파트너스",
-   "title": "[레드포인트파트너스] AI-Native Equity Research Intern(PM 직속)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43155",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": "2026-11-16",
-   "intern": false,
-   "category": "증권·IB",
-   "extra": "금융투자회사",
-   "sources": [
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43155"
-    }
-   ],
-   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -3042,6 +2429,636 @@
     }
    ],
    "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "캐치",
+   "company": "SC제일은행",
+   "title": "Coverage Banking Internship Programme Korea 2027 채용",
+   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574586",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "posted": "2026-10-01",
+   "intern": true,
+   "category": "외국계 금융",
+   "extra": "",
+   "sources": [
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574586"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "캐치",
+   "company": "SC제일은행",
+   "title": "Global Markets Internship Programme Korea 2027 채용",
+   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574584",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "posted": "2026-10-01",
+   "intern": true,
+   "category": "외국계 금융",
+   "extra": "",
+   "sources": [
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574584"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "캐치",
+   "company": "SC제일은행",
+   "title": "Mergers & Acquisitions Corporate & Investment Banking Internship 채용",
+   "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574583",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "posted": "2026-10-01",
+   "intern": true,
+   "category": "외국계 금융",
+   "extra": "",
+   "sources": [
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/574583"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "리딩자산운용",
+   "title": "[리딩자산운용] 체험형 인턴 채용(3개월)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43431",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-12-07",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43431"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "source": "금융투자협회",
+   "company": "IBK자산운용",
+   "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-12-03",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "source": "금융투자협회",
+   "company": "서스틴베스트",
+   "title": "[서스틴베스트] 2027년 정기주주총회 시즌 의안분석 인턴 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-12-03",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "source": "금융투자협회",
+   "company": "씨스퀘어자산운용",
+   "title": "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-12-01",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "코리아에셋투자증권",
+   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-12-01",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "트러스톤자산운용",
+   "title": "트러스톤자산운용(주) 동계 체험형 인턴 채용공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43289",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-25",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43289"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-26",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "브레인자산운용",
+   "title": "[케이와이프라이빗에쿼티] 운용팀 체험형 인턴 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-25",
+   "intern": true,
+   "category": "PE",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-25",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "로버스트자산운용",
+   "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용(~12/09까지)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249",
+   "deadline": "2026-12-09",
+   "deadline_note": null,
+   "posted": "2026-11-23",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-24",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "하나자산운용",
+   "title": "[하나자산운용] 채권운용본부 채권운용2팀 인턴 채용 (육휴대체인력)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-20",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "하나자산운용",
+   "title": "[하나자산운용] 글로벌멀티에셋운용본부 멀티에셋솔루션팀 인턴",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42668",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-14",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42668"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "카카오페이증권",
+   "title": "[인턴십] 컴플라이언스(체험형)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-18",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한국투자증권",
+   "title": "[한국투자증권] 리서치본부 인턴 모집 (자산배분/ETF RA)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-17",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한국투자증권",
+   "title": "[한국투자증권] 리서치본부 인턴 모집(해외 대체투자 RA)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43127",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-12",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43127"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한국투자증권",
+   "title": "(기존 공고 연장) [한국투자증권] eBiz본부 MTS기획부 인턴 모집",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42677",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-15",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42677"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한국자산평가",
+   "title": "[한국자산평가][대체평가1,2사업본부] 경력 및 신입(인턴) 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-16",
+   "intern": true,
+   "category": "신용평가",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "카디안자산운용",
+   "title": "[카디안자산운용] 주식운용본부 인턴 채용 (2027년 상반기)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-13",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "미래에셋자산운용",
+   "title": "[미래에셋자산운용] IT본부 보안인프라팀 신입(정규직 전환형 인턴사원) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43011",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-05",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43011"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "미래에셋자산운용",
+   "title": "[미래에셋자산운용] 디지털마케팅부문 마케팅지원팀 신입(정규직 전환형 인턴사원) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42703",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-16",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42703"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "미래에셋자산운용",
+   "title": "[미래에셋자산운용] AI금융공학운용부문 AI퀀트운용본부 신입(정규직 전환형 인턴사원) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42702",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-16",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42702"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "미래에셋자산운용",
+   "title": "[미래에셋자산운용] 주식운용부문 신입(정규직 전환형 인턴사원) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42701",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-16",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42701"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "알파자산운용",
+   "title": "[알파자산운용] PE본부 채용전환용 인턴 채용공고(~채용 시까지)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42934",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-30",
+   "intern": true,
+   "category": "PE",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42934"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한양증권",
+   "title": "[한양증권] 리서치센터 인턴 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42799",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-22",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42799"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한양증권",
+   "title": "[한양증권] 채권부 인턴사원 채용공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42791",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-22",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42791"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "한양증권",
+   "title": "[한양증권] 자본시장본부 신입(채용연계형 인턴) 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42672",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-14",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42672"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "와이드크릭자산운용",
+   "title": "와이드크릭자산운용 투자운용본부 단기 아르바이트(인턴) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42765",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-20",
+   "intern": true,
+   "category": "자산운용",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42765"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "신한투자증권",
+   "title": "[신한투자증권] 리서치본부 RA 공개채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42825",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-10-23",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=42825"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "source": "금융투자협회",
+   "company": "레드포인트파트너스",
+   "title": "[레드포인트파트너스] AI-Native Equity Research Intern(PM 직속)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43155",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": "2026-11-16",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "",
+   "sources": [
+    {
+     "name": "금융투자협회",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43155"
+    }
+   ],
+   "carried": true,
+   "first_seen": "2026-11-19",
    "is_new": false
   }
  ]
