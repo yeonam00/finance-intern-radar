@@ -5,6 +5,7 @@
 """
 import json
 import re
+import time
 import datetime as dt
 from urllib.parse import quote, urljoin
 
@@ -326,10 +327,18 @@ def kofia(max_pages=8):
     cutoff = TODAY - dt.timedelta(days=60)
     for word in ["인턴", "RA", "체험형", "Intern"]:
         for page in range(1, max_pages + 1):
-            r = get("https://www.kofia.or.kr/brd/m_96/list.do",
-                    params={"page": page, "srchWord": word, "srchTp": "0"})
-            s = BeautifulSoup(r.text, "lxml")
-            rows = s.select("table tbody tr")
+            # 가끔 목록 표가 통째로 빈 페이지가 와서(12/10 '인턴' 검색 결과 전체 누락) 다시 요청한다.
+            # 결과가 없을 때도 '검색결과 없음' 행은 있으므로, 행이 아예 없으면 비정상 응답이다.
+            for attempt in range(3):
+                r = get("https://www.kofia.or.kr/brd/m_96/list.do",
+                        params={"page": page, "srchWord": word, "srchTp": "0"})
+                rows = BeautifulSoup(r.text, "lxml").select("table tbody tr")
+                if rows:
+                    break
+                time.sleep(3 * (attempt + 1))
+            if not rows and page == 1:
+                # 지난 결과를 유지하도록 실패로 처리
+                raise RuntimeError(f"'{word}' 검색 목록이 비어 있음")
             stop = False
             for tr in rows:
                 td = tr.find_all("td")

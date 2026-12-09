@@ -49,6 +49,7 @@ COMPANY_ALIASES = [
     (r"커니|Kearney", "Kearney"),
     (r"새빛회계|Forvis\s*Mazars", "Forvis Mazars 새빛"),
     (r"다날투자파트너스", "다날투자파트너스"),
+    (r"한국\s*ESG\s*기준원|한국이에스지기준원", "한국ESG기준원"),
     (r"하나저축은행", "하나저축은행"),
     (r"메트라이프", "메트라이프생명"),
     (r"NH\s*-?\s*아문디|NH\s*-?\s*Amundi|엔에이치\s*아문디", "NH-Amundi자산운용"),
@@ -112,6 +113,18 @@ def norm_title(title, company):
     return t
 
 
+def title_tags(title, company):
+    """제목 앞 [ ] 태그에서 회사명을 뺀 내용 (예: [한국자산평가][솔루션, 컨설팅] → 솔루션컨설팅)."""
+    m = re.match(r"^\s*((?:\[[^\]]*\]\s*)+)", title or "")
+    if not m:
+        return ""
+    t = re.sub(r"[^0-9a-z가-힣]", "", m.group(1).lower())
+    for c in (norm_company(company), re.sub(r"[^0-9a-z가-힣]", "", (company or "").lower())):
+        if c:
+            t = t.replace(c, "")
+    return t
+
+
 def merge(jobs):
     groups = {}
     for j in jobs:
@@ -125,12 +138,20 @@ def merge(jobs):
             for m in merged:
                 if comp == "_":
                     continue
-                if similar(nt, m["_nt"]):
-                    hit = m
-                    break
+                if not similar(nt, m["_nt"]):
+                    continue
+                # 같은 사이트의 다른 글인데 양쪽 [부서] 태그가 서로 다르면 별개 공고
+                # (금투협 '[한국자산평가][솔루션, 컨설팅]' vs '[한국자산평가][대체평가1,2사업본부]')
+                same_site = any(s["name"] == j["source"] and s["url"] != j["url"] for s in m["sources"])
+                a, b = m["_tags"].get(j["source"], ""), title_tags(j["title"], j["company"])
+                if same_site and a and b and a != b:
+                    continue
+                hit = m
+                break
             if hit:
                 if not any(s["url"] == j["url"] or s["name"] == j["source"] for s in hit["sources"]):
                     hit["sources"].append({"name": j["source"], "url": j["url"]})
+                    hit["_tags"][j["source"]] = title_tags(j["title"], j["company"])
                 for k in ("deadline", "posted", "deadline_note"):
                     if not hit.get(k) and j.get(k):
                         hit[k] = j[k]
@@ -139,12 +160,14 @@ def merge(jobs):
             else:
                 j = dict(j)
                 j["_nt"] = nt
+                j["_tags"] = {j["source"]: title_tags(j["title"], j["company"])}
                 j["company"] = canon_company(j["company"]) or j["company"]
                 j["sources"] = [{"name": j["source"], "url": j["url"]}]
                 merged.append(j)
         out.extend(merged)
     for j in out:
         j.pop("_nt", None)
+        j.pop("_tags", None)
     return out
 
 

@@ -43,7 +43,7 @@ ACCOUNTING = re.compile(
 CONSULTING_FIRMS = re.compile(
     r"McKinsey|맥킨지|\bBCG\b|Boston\s*Consulting|보스턴\s*컨설팅|Bain\s*&\s*Company|베인앤드?컴퍼니|"
     r"Kearney|에이티\s*커니|AT\s*커니|커니\s*코리아|Oliver\s*Wyman|올리버\s*와이만|Roland\s*Berger|롤랜드\s*버거|Strategy&|"
-    r"L\.?E\.?K\.?\s*Consulting|Arthur\s*D\.?\s*Little|\bADL\b|Accenture\s*Strategy|"
+    r"L\.?E\.?K\.?\s*Consulting|Arthur\s*D\.?\s*Little|아서\s*디\s*리틀|\bADL\b|Accenture\s*Strategy|"
     r"Parthenon|파르테논|Simon[\s-]*Kucher|Alvarez|AlixPartners|FTI\s*Consulting",
     re.I,
 )
@@ -79,14 +79,14 @@ VC = re.compile(
     r"액셀러레이터|accelerator|투자\s*심사|심사역|신기술\s*사업|신기술사업금융|기술지주|(?<![A-Za-z])VC(?![A-Za-z])|CVC|"
     r"투자\s*파트너스|임팩트\s*투자|스타트업\s*투자|시드\s*투자|디캠프|D\.?CAMP|퓨처플레이|스파크랩|프라이머(?!리)|매쉬업|"
     r"카카오벤처스|본엔젤스|알토스|소프트뱅크벤처스|KB인베스트|한국투자파트너스|에이티넘|(?-i:\bDSC\b)|LB인베스트|"
-    r"캡스톤|컴퍼니케이|IMM인베스트|SV인베스트|대성창투|TS인베스트|우리벤처|NH벤처|하나벤처스|신한벤처",
+    r"캡스톤|컴퍼니케이|블루포인트|IMM인베스트|SV인베스트|대성창투|TS인베스트|우리벤처|NH벤처|하나벤처스|신한벤처",
     re.I,
 )
 
 ASSET_MGMT = re.compile(
-    r"자산\s*운용|운용사|asset\s*management|asset\s*mgmt|투자\s*자문|\bAMC\b|(?<![가-힣])리츠|\bREITs?\b|자산\s*신탁|"
+    r"자산\s*운용|운용사|asset\s*management|asset\s*mgmt|투자\s*자문|\bAMC\b|(?<![가-힣])리츠|\bREITs?\b|자산\s*신탁|투자\s*일임|"
     r"대체\s*투자|alternative\s*invest|펀드\s*매니저|fund\s*manag|포트폴리오\s*매니저|portfolio\s*manag|"
-    r"주식\s*운용|채권\s*운용|퀀트",
+    r"주식\s*운용|채권\s*운용|투자\s*운용|퀀트",
     re.I,
 )
 
@@ -101,7 +101,7 @@ PUBLIC = re.compile(
     r"예금보험|주택금융|신용보증|기술보증|신용보증기금|기술보증기금|자산관리공사|캠코|KAMCO|한국거래소|KRX|"
     r"예탁결제원|증권금융|금융감독원|금감원|한국은행|공무원연금|사학연금|교직원공제|군인공제|행정공제|"
     r"서민금융|금융결제원|국제금융센터|코스콤|한국자산관리|농업정책보험금융원|중소벤처기업진흥|무역보험|"
-    r"한국벤처캐피탈협회|금융투자협회|여신금융협회|은행연합회|생명보험협회|손해보험협회|보험개발원|신용정보원",
+    r"한국\s*ESG\s*기준원|이에스지\s*기준원|기업지배구조원|한국벤처캐피탈협회|금융투자협회|여신금융협회|은행연합회|생명보험협회|손해보험협회|보험개발원|신용정보원",
     re.I,
 )
 
@@ -115,7 +115,7 @@ OTHER_FIN = re.compile(
 EXCLUDE = re.compile(
     r"보험\s*설계|설계사|보험\s*영업|텔레마케|TM\s*상담|콜센터|상담원|채권\s*추심|대출\s*상담|"
     r"헤드헌터|HR\s*컨설턴트|커리어\s*컨설턴트|인재\s*컨설턴트|분양|부동산\s*중개|공인중개|"
-    r"카드\s*뉴스|명함|보안\s*요원|경비|미화|운전|배송|물류센터|생산직|판매직|매장|병원\s*영업|의료\s*소모품|건강보험공단|병원|수련생|아카데미|부트캠프|교육생\s*모집",
+    r"카드\s*뉴스|명함|보안\s*요원|경비|미화|운전|배송|물류센터|생산직|판매직|매장|병원\s*영업|의료\s*소모품|건강보험공단|건강보험\s*심사평가원|병원|수련생|아카데미|부트캠프|교육생\s*모집",
     re.I,
 )
 
@@ -180,6 +180,8 @@ def classify(company: str, title: str, hint: str | None = None) -> str | None:
         return "증권·IB"
     if PUBLIC.search(title):
         return "정책금융·공공"
+    if re.search(r"금융\s*[·ㆍ/]?\s*투자\s*분석", title):
+        return "은행·보험·기타"
     if OTHER_FIN.search(company):
         return "은행·보험·기타"
     if hint:
