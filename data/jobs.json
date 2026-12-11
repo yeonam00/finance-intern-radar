@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-11 05:48",
+ "generated_at": "2026-12-11 21:05",
  "today": "2026-12-11",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1036,
-   "sec": 77.7,
-   "kept": 51
+   "fetched": 1050,
+   "sec": 77.5,
+   "kept": 50
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 285,
-   "sec": 11.8,
+   "sec": 5.5,
    "kept": 3
   },
   {
@@ -38,66 +38,66 @@
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 801,
-   "sec": 46.8,
-   "kept": 30
+   "fetched": 830,
+   "sec": 48.1,
+   "kept": 31
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 242,
-   "sec": 22.0,
-   "kept": 31
+   "fetched": 239,
+   "sec": 23.0,
+   "kept": 32
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 503,
-   "sec": 30.2,
+   "fetched": 513,
+   "sec": 30.0,
    "kept": 13
   },
   {
    "name": "잡알리오",
    "ok": true,
-   "fetched": 43,
-   "sec": 11.7,
+   "fetched": 44,
+   "sec": 12.8,
    "kept": 2
   },
   {
    "name": "벤처투자포털",
    "ok": true,
-   "fetched": 86,
-   "sec": 12.3,
-   "kept": 4
+   "fetched": 89,
+   "sec": 11.8,
+   "kept": 5
   },
   {
    "name": "금융투자협회",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 132.2,
+   "sec": 131.6,
    "carried": 31,
    "kept": 31
   },
   {
    "name": "고려대 경영CDC",
    "ok": true,
-   "fetched": 54,
-   "sec": 3.2,
-   "kept": 14
+   "fetched": 58,
+   "sec": 3.8,
+   "kept": 15
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 42.9,
-   "kept": 14
+   "sec": 40.8,
+   "kept": 13
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
-   "fetched": 19,
-   "sec": 69.9,
+   "fetched": 20,
+   "sec": 67.5,
    "kept": 2
   }
  ],
@@ -528,6 +528,26 @@
     }
    ],
    "first_seen": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "source": "잡코리아",
+   "company": "DB증권",
+   "title": "DB증권 IB부문 인턴 채용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522152",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "증권·IB",
+   "extra": "인턴 채용 진행중 | 스크랩 | DB증권 IB부문 인턴 채용 | 디비증권㈜ | DB그룹 | 서울 영등포구 | 증권·보험·카드, 사무보조, 금융영업 | 즉시 지원 | 경력무관",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522152"
+    }
+   ],
+   "first_seen": "2026-12-11",
    "is_new": true
   },
   {
@@ -1031,42 +1051,6 @@
    ],
    "first_seen": "2026-12-02",
    "is_new": false
-  },
-  {
-   "source": "링커리어",
-   "company": "EY한영",
-   "title": "세무부문 개인소득 세무자문 인턴 채용",
-   "url": "https://linkareer.com/activity/369470",
-   "deadline": "2026-12-11",
-   "deadline_note": null,
-   "posted": "2026-12-07",
-   "intern": true,
-   "category": "회계법인·FAS",
-   "extra": "재무/IR",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/369470"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784591"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496526"
-    },
-    {
-     "name": "슈퍼루키",
-     "url": "https://www.superookie.com/jobs/6b178f0e40a7645005212162"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585862"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": true
   },
   {
    "source": "링커리어",
@@ -1934,6 +1918,54 @@
   },
   {
    "source": "사람인",
+   "company": "EY한영",
+   "title": "EY한영 마켓부문 사업지원팀 정규전환형 인턴",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818402",
+   "deadline": "2026-12-17",
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "서울 영등포구 신입 대졸↑ 인턴직 기업홍보 , 디지털마케팅 , 마케팅 , 홍보 , 회계법인 등록일 26/12/11",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818402"
+    },
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526254"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "is_new": true
+  },
+  {
+   "source": "사람인",
+   "company": "EY한영",
+   "title": "세무부문 개인소득 세무자문 인턴 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784591",
+   "deadline": "2027-01-08",
+   "deadline_note": null,
+   "posted": "2026-12-07",
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "서울 영등포구 경력무관 대졸↑ 계약직 세무사 , 공인회계사 , 회계사 , AICPA , KICPA 외 등록일 26/12/08",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784591"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585862"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "source": "사람인",
    "company": "다산회계법인",
    "title": "[다산회계법인 2본부] 국가 R&D사업 연구비 정산 보조 모집",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566281",
@@ -2118,6 +2150,26 @@
   },
   {
    "source": "벤처투자포털",
+   "company": "이에스인베스터",
+   "title": "이에스인베스터(주) 투자본부(인턴) 채용공고",
+   "url": "https://www.vcs.go.kr/web/portal/recruitment/view/b7c3542bf51f11f1a4b6f220ef0ee4a5/all",
+   "deadline": "2026-12-24",
+   "deadline_note": null,
+   "posted": "2026-12-11",
+   "intern": false,
+   "category": "VC",
+   "extra": "VC 투자사",
+   "sources": [
+    {
+     "name": "벤처투자포털",
+     "url": "https://www.vcs.go.kr/web/portal/recruitment/view/b7c3542bf51f11f1a4b6f220ef0ee4a5/all"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "is_new": true
+  },
+  {
+   "source": "벤처투자포털",
    "company": "에스브이인베스트먼트",
    "title": "에스브이인베스트먼트(주) 경영기획부문 투자관리팀 인턴 채용",
    "url": "https://www.vcs.go.kr/web/portal/recruitment/view/8872c143f3a611f1a4b6f220ef0ee4a5/all",
@@ -2195,6 +2247,26 @@
    ],
    "first_seen": "2026-11-07",
    "is_new": false
+  },
+  {
+   "source": "고려대 경영CDC",
+   "company": "한국에스지증권",
+   "title": "[한국에스지증권] Debt Capital Markets Trainee 채용",
+   "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=15004",
+   "deadline": "2026-12-23",
+   "deadline_note": null,
+   "posted": "2026-12-11",
+   "intern": true,
+   "category": "증권·IB",
+   "extra": "인턴 인턴",
+   "sources": [
+    {
+     "name": "고려대 경영CDC",
+     "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=15004"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "is_new": true
   },
   {
    "source": "고려대 경영CDC",
