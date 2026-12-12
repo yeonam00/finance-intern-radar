@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-11 21:05",
- "today": "2026-12-11",
+ "generated_at": "2026-12-12 17:49",
+ "today": "2026-12-12",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1050,
-   "sec": 77.5,
-   "kept": 50
+   "fetched": 1047,
+   "sec": 82.8,
+   "kept": 48
   },
   {
    "name": "자소설닷컴",
    "ok": true,
-   "fetched": 285,
-   "sec": 5.5,
+   "fetched": 298,
+   "sec": 12.6,
    "kept": 3
   },
   {
@@ -23,51 +23,49 @@
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
    "fetched": 0,
    "sec": 0.6,
-   "carried": 30,
-   "kept": 30
+   "carried": 29,
+   "kept": 29
   },
   {
    "name": "원티드",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
-   "fetched": 0,
-   "sec": 0.8,
-   "carried": 0,
+   "ok": true,
+   "fetched": 1388,
+   "sec": 128.9,
    "kept": 0
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 830,
-   "sec": 48.1,
+   "fetched": 840,
+   "sec": 54.8,
    "kept": 31
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 239,
-   "sec": 23.0,
+   "fetched": 228,
+   "sec": 24.6,
    "kept": 32
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 513,
-   "sec": 30.0,
+   "fetched": 504,
+   "sec": 30.7,
    "kept": 13
   },
   {
    "name": "잡알리오",
    "ok": true,
-   "fetched": 44,
-   "sec": 12.8,
+   "fetched": 38,
+   "sec": 10.9,
    "kept": 2
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 89,
-   "sec": 11.8,
+   "sec": 12.2,
    "kept": 5
   },
   {
@@ -75,57 +73,33 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.6,
-   "carried": 31,
-   "kept": 31
+   "sec": 131.0,
+   "carried": 30,
+   "kept": 30
   },
   {
    "name": "고려대 경영CDC",
    "ok": true,
-   "fetched": 58,
-   "sec": 3.8,
+   "fetched": 57,
+   "sec": 3.7,
    "kept": 15
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 40.8,
+   "sec": 41.8,
    "kept": 13
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 20,
-   "sec": 67.5,
+   "sec": 66.9,
    "kept": 2
   }
  ],
  "jobs": [
-  {
-   "source": "링커리어",
-   "company": "코리아에셋투자증권",
-   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-   "url": "https://linkareer.com/activity/370575",
-   "deadline": "2026-12-11",
-   "deadline_note": null,
-   "posted": "2026-12-01",
-   "intern": true,
-   "category": "증권·IB",
-   "extra": "재무/회계/세무",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/370575"
-    },
-    {
-     "name": "금융투자협회",
-     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
   {
    "source": "링커리어",
    "company": "우체국금융개발원",
@@ -508,7 +482,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "잡코리아",
@@ -528,7 +502,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "잡코리아",
@@ -608,7 +582,7 @@
    "title": "[삼일피더블유씨엑셀러레이션센터] LoS Support팀 인턴 채용",
    "url": "https://linkareer.com/activity/368630",
    "deadline": "2026-12-13",
-   "deadline_note": null,
+   "deadline_note": "내일마감",
    "posted": "2026-12-02",
    "intern": true,
    "category": "회계법인·FAS",
@@ -640,7 +614,7 @@
    "title": "[삼일회계법인] Fulcrum GC(Global Coordination) 인턴 채용",
    "url": "https://linkareer.com/activity/366700",
    "deadline": "2026-12-13",
-   "deadline_note": null,
+   "deadline_note": "내일마감",
    "posted": "2026-11-24",
    "intern": true,
    "category": "회계법인·FAS",
@@ -978,87 +952,11 @@
   },
   {
    "source": "링커리어",
-   "company": "삼정KPMG",
-   "title": "[삼정KPMG] [인턴] 회계팀 연말정산 인턴 채용",
-   "url": "https://linkareer.com/activity/369662",
-   "deadline": "2026-12-11",
-   "deadline_note": "오늘마감",
-   "posted": "2026-12-07",
-   "intern": true,
-   "category": "회계법인·FAS",
-   "extra": "재무/회계/세무",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/369662"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776518"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585836"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "is_new": true
-  },
-  {
-   "source": "링커리어",
-   "company": "삼정KPMG",
-   "title": "[삼정KPMG] [인턴] 전략 컨설팅 프로젝트 RA인턴 채용",
-   "url": "https://linkareer.com/activity/364100",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "posted": "2026-11-12",
-   "intern": true,
-   "category": "회계법인·FAS",
-   "extra": "시장조사/리서치",
-   "sources": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/364100"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654338"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/580958"
-    }
-   ],
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "source": "잡코리아",
-   "company": "삼정KPMG",
-   "title": "[삼정KPMG] ITS 업무지원 인턴",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467348",
-   "deadline": null,
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "회계법인·FAS",
-   "extra": "인턴 채용 진행중 | 스크랩 | [삼정KPMG] ITS 업무지원 인턴 | 삼정회계법인 | 서울 강남구 | 회계·세무·법무, 사무담당자, 총무 | 홈페이지 지원 | 신입",
-   "sources": [
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467348"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "source": "링커리어",
    "company": "우리자산신탁",
    "title": "[우리자산신탁] 채용연계형 인턴 모집 (12/4~12/13)",
    "url": "https://linkareer.com/activity/369371",
    "deadline": "2026-12-13",
-   "deadline_note": null,
+   "deadline_note": "내일마감",
    "posted": "2026-12-04",
    "intern": true,
    "category": "자산운용",
@@ -1515,6 +1413,10 @@
     {
      "name": "링커리어",
      "url": "https://linkareer.com/activity/365875"
+    },
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675313"
     }
    ],
    "first_seen": "2026-11-20",
@@ -1662,6 +1564,54 @@
   },
   {
    "source": "링커리어",
+   "company": "삼정KPMG",
+   "title": "[삼정KPMG] [인턴] 전략 컨설팅 프로젝트 RA인턴 채용",
+   "url": "https://linkareer.com/activity/364100",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "posted": "2026-11-12",
+   "intern": true,
+   "category": "회계법인·FAS",
+   "extra": "시장조사/리서치",
+   "sources": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/364100"
+    },
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654338"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/580958"
+    }
+   ],
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "잡코리아",
+   "company": "삼정KPMG",
+   "title": "[삼정KPMG] ITS 업무지원 인턴",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467348",
+   "deadline": null,
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "회계법인·FAS",
+   "extra": "인턴 채용 진행중 | 스크랩 | [삼정KPMG] ITS 업무지원 인턴 | 삼정회계법인 | 서울 강남구 | 회계·세무·법무, 사무담당자, 총무 | 홈페이지 지원 | 신입",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467348"
+    }
+   ],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "source": "링커리어",
    "company": "Kim & Lee, LLP",
    "title": "[미국] 1972년 설립된 회계법인 회계 모집",
    "url": "https://linkareer.com/activity/360332",
@@ -1782,7 +1732,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "사람인",
@@ -1833,12 +1783,12 @@
    "company": "다날투자파트너스",
    "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758",
-   "deadline": "2026-12-13",
-   "deadline_note": null,
+   "deadline": null,
+   "deadline_note": "내일마감",
    "posted": null,
    "intern": false,
    "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자검토 , 투자자산 , 사업제휴 , 시장조사 외 등록일 26/11/13",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자검토 , 기업분석 , 사업제휴 , 시장조사 외 등록일 26/11/13",
    "sources": [
     {
      "name": "사람인",
@@ -1906,7 +1856,7 @@
    "posted": null,
    "intern": false,
    "category": "외국계 금융",
-   "extra": "서울전체 신입·경력 대졸↑ 인턴직 투자심사 , 투자검토 , 투자분석 , 마케팅기획 , 마케팅전략 외 수정일 26/12/10",
+   "extra": "서울전체 신입·경력 대졸↑ 인턴직 투자분석 , 투자심사 , 투자자문 , 투자자문사 , 투자자산 외 수정일 26/12/10",
    "sources": [
     {
      "name": "사람인",
@@ -1950,7 +1900,7 @@
    "posted": "2026-12-07",
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 영등포구 경력무관 대졸↑ 계약직 세무사 , 공인회계사 , 회계사 , AICPA , KICPA 외 등록일 26/12/08",
+   "extra": "서울 영등포구 경력무관 대졸↑ 계약직 회계 , 재무 , 공인회계사 , 세무사 , 회계사 외 등록일 26/12/08",
    "sources": [
     {
      "name": "사람인",
@@ -1962,7 +1912,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "사람인",
@@ -2306,7 +2256,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "고려대 경영CDC",
@@ -2326,7 +2276,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "고려대 경영CDC",
@@ -2572,7 +2522,7 @@
    ],
    "carried": true,
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "금융투자협회",
@@ -2593,7 +2543,7 @@
    ],
    "carried": true,
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "금융투자협회",
@@ -2614,7 +2564,7 @@
    ],
    "carried": true,
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "금융투자협회",
