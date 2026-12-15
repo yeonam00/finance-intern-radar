@@ -356,9 +356,14 @@ def kofia(max_pages=8):
                     continue
                 seen.add(m.group(1))
                 title = clean(td[2].get_text())
+                company = clean(td[1].get_text())
+                # 협회가 대신 올린 글은 회사명 칸이 '금융투자협회' → 제목 앞 [회사명]을 쓴다
+                tag = re.match(r"\[([^\]]+)\]", title)
+                if company == "금융투자협회" and tag:
+                    company = tag.group(1)
                 dl = deadline_from_title(title)
                 jobs.append(Job(
-                    source="금융투자협회", company=clean(td[1].get_text()), title=title,
+                    source="금융투자협회", company=company, title=title,
                     url=f"https://www.kofia.or.kr/brd/m_96/view.do?seq={m.group(1)}",
                     deadline=iso(dl), posted=iso(posted), intern=False, extra="금융투자회사",
                 ))

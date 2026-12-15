@@ -50,7 +50,7 @@ CONSULTING_FIRMS = re.compile(
 CONSULTING_TITLE = re.compile(r"전략\s*컨설팅|경영\s*컨설팅|Strategy\s*Consult|Management\s*Consult|M&A\s*컨설팅|재무\s*컨설팅", re.I)
 
 FOREIGN = re.compile(
-    r"Goldman|골드만|Morgan\s*Stanley|모건\s*스탠리|J\.?\s*P\.?\s*Morgan|JP모간|제이피모간|\bCiti\b|Citibank|^씨티|한국씨티|씨티은행|씨티그룹|씨티글로벌|"
+    r"Goldman|골드만|Morgan\s*Stanley|모건\s*스탠리|J\.?\s*P\.?\s*Morgan|JP모간|제이피모간|\bCiti\b|Citibank|^씨티(?![가-힣])|한국씨티|씨티은행|씨티그룹|씨티글로벌|"
     r"Bank\s*of\s*America|BofA|뱅크오브아메리카|Deutsche|도이치|\bUBS\b|HSBC|Standard\s*Chartered|SC제일|스탠다드차타드|"
     r"Macquarie|맥쿼리|Nomura|노무라|BNP|Soci[eé]t[eé]\s*G[eé]n[eé]rale|소시에테|\bING\b|아이엔지|Natixis|나티시스|"
     r"CLSA|Barclays|바클레이즈|Cr[eé]dit\s*Agricole|크레디아그리콜|Mizuho|미즈호|MUFG|SMBC|미쓰비시\s*UFJ|Jefferies|"
@@ -66,9 +66,9 @@ FOREIGN = re.compile(
 )
 
 PE = re.compile(
-    r"프라이빗\s*에쿼티|private\s*equity|사모\s*펀드|사모투자|(?<![A-Za-z])PE(?![A-Za-z])|바이아웃|buy[\s-]?out|"
+    r"프라이빗\s*에쿼티|private\s*equity|사모\s*펀드|사모투자|(?<![A-Za-z])PEF?(?![A-Za-z])|바이아웃|buy[\s-]?out|"
     r"MBK|한앤컴퍼니|한앤코|IMM\s*(PE|프라이빗|인베스트)|스틱인베스트|VIG\s*파트너스|어펄마|글랜우드|스카이레이크|"
-    r"프랙시스|JKL|큐캐피탈|유니슨캐피탈|헬리오스|키스톤|오퍼스|웰투시|케이스톤|LB\s*프라이빗|파인트리|"
+    r"프랙시스|JKL|제이케이엘|큐캐피탈|유니슨캐피탈|헬리오스|키스톤|오퍼스|웰투시|케이스톤|LB\s*프라이빗|파인트리|"
     r"H&Q|에이치엔큐|어센트|이음\s*PE|노틱|SG\s*PE|도미누스|센트로이드|(?<![A-Za-z])E&F(?![A-Za-z])|이앤에프|프리미어파트너스|"
     r"코스톤|원익투자|스톤브릿지",
     re.I,
