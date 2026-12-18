@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 01:52",
+ "generated_at": "2026-12-19 06:12",
  "today": "2026-12-19",
  "runner": "GitHub 서버",
  "status": [
@@ -7,14 +7,14 @@
    "name": "링커리어",
    "ok": true,
    "fetched": 1014,
-   "sec": 76.1,
+   "sec": 74.8,
    "kept": 40
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 253,
-   "sec": 11.8,
+   "sec": 4.8,
    "kept": 2
   },
   {
@@ -22,24 +22,22 @@
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
    "fetched": 0,
-   "sec": 0.6,
+   "sec": 0.3,
    "carried": 24,
    "kept": 24
   },
   {
    "name": "원티드",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
-   "fetched": 0,
-   "sec": 0.2,
-   "carried": 1,
+   "ok": true,
+   "fetched": 1382,
+   "sec": 106.9,
    "kept": 1
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 947,
-   "sec": 49.5,
+   "fetched": 953,
+   "sec": 48.7,
    "kept": 27
   },
   {
@@ -47,7 +45,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%A6%9D%EA%B6%8C%20%EC%9D%B8%ED%84%B4&tabType=recruit (Caused by ConnectTimeou",
    "fetched": 0,
-   "sec": 130.7,
+   "sec": 130.1,
    "carried": 22,
    "kept": 22
   },
@@ -55,21 +53,23 @@
    "name": "피플앤잡",
    "ok": true,
    "fetched": 512,
-   "sec": 29.9,
+   "sec": 28.9,
    "kept": 9
   },
   {
    "name": "잡알리오",
-   "ok": true,
-   "fetched": 26,
-   "sec": 8.9,
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.alio.go.kr', port=443) at 0x7",
+   "fetched": 0,
+   "sec": 130.4,
+   "carried": 1,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 80,
-   "sec": 13.0,
+   "sec": 10.9,
    "kept": 7
   },
   {
@@ -77,7 +77,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.6,
+   "sec": 130.4,
    "carried": 30,
    "kept": 30
   },
@@ -85,21 +85,21 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 45,
-   "sec": 3.7,
+   "sec": 3.0,
    "kept": 12
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 41.6,
+   "sec": 39.7,
    "kept": 11
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 23,
-   "sec": 69.2,
+   "sec": 67.9,
    "kept": 2
   }
  ],
@@ -1382,6 +1382,26 @@
    "is_new": false
   },
   {
+   "source": "원티드",
+   "company": "Launcher Capital",
+   "title": "[인턴] Full-Stack Marketer(Global)",
+   "url": "https://www.wanted.co.kr/wd/403344",
+   "deadline": null,
+   "deadline_note": "채용시 마감",
+   "posted": null,
+   "intern": true,
+   "category": "은행·보험·기타",
+   "extra": "intern",
+   "sources": [
+    {
+     "name": "원티드",
+     "url": "https://www.wanted.co.kr/wd/403344"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "source": "사람인",
    "company": "부국증권",
    "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용공고",
@@ -2173,27 +2193,6 @@
    ],
    "carried": true,
    "first_seen": "2026-12-17",
-   "is_new": true
-  },
-  {
-   "source": "원티드",
-   "company": "Launcher Capital",
-   "title": "[인턴] Full-Stack Marketer(Global)",
-   "url": "https://www.wanted.co.kr/wd/403344",
-   "deadline": null,
-   "deadline_note": "채용시 마감",
-   "posted": null,
-   "intern": true,
-   "category": "은행·보험·기타",
-   "extra": "",
-   "sources": [
-    {
-     "name": "원티드",
-     "url": "https://www.wanted.co.kr/wd/403344"
-    }
-   ],
-   "carried": true,
-   "first_seen": "2026-12-16",
    "is_new": true
   },
   {
