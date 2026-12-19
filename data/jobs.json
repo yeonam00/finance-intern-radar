@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-19 11:04",
+ "generated_at": "2026-12-19 19:38",
  "today": "2026-12-19",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1014,
-   "sec": 66.2,
+   "fetched": 1013,
+   "sec": 67.3,
    "kept": 40
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 253,
-   "sec": 5.9,
+   "sec": 4.0,
    "kept": 2
   },
   {
@@ -22,7 +22,7 @@
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.catch.co.kr/api/v1.0/recruit/information/getRecruitList?Keyword=%EC%9D%B8%ED%84%B4&Sort=0&curpage=1&pageSize=100&onRecruitYN=Y",
    "fetched": 0,
-   "sec": 0.7,
+   "sec": 0.5,
    "carried": 24,
    "kept": 24
   },
@@ -38,36 +38,36 @@
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 786,
-   "sec": 83.2,
+   "fetched": 782,
+   "sec": 44.6,
    "kept": 24
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 245,
-   "sec": 22.7,
+   "fetched": 246,
+   "sec": 20.8,
    "kept": 20
   },
   {
    "name": "피플앤잡",
    "ok": true,
    "fetched": 512,
-   "sec": 31.3,
+   "sec": 28.2,
    "kept": 9
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 26,
-   "sec": 8.9,
+   "sec": 7.7,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 80,
-   "sec": 13.3,
+   "sec": 11.8,
    "kept": 7
   },
   {
@@ -75,7 +75,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.8,
+   "sec": 131.4,
    "carried": 30,
    "kept": 30
   },
@@ -83,21 +83,21 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 45,
-   "sec": 4.0,
+   "sec": 2.8,
    "kept": 12
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 41.0,
+   "sec": 39.6,
    "kept": 11
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 23,
-   "sec": 68.0,
+   "sec": 67.9,
    "kept": 2
   }
  ],
