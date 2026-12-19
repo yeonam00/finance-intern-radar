@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 00:51",
+ "generated_at": "2026-12-20 05:14",
  "today": "2026-12-20",
  "runner": "GitHub 서버",
  "status": [
@@ -7,14 +7,14 @@
    "name": "링커리어",
    "ok": true,
    "fetched": 1010,
-   "sec": 81.7,
+   "sec": 74.8,
    "kept": 40
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 253,
-   "sec": 10.2,
+   "sec": 4.2,
    "kept": 2
   },
   {
@@ -39,35 +39,35 @@
    "name": "사람인",
    "ok": true,
    "fetched": 804,
-   "sec": 49.4,
+   "sec": 46.9,
    "kept": 20
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 241,
-   "sec": 22.5,
+   "fetched": 240,
+   "sec": 21.6,
    "kept": 18
   },
   {
    "name": "피플앤잡",
    "ok": true,
    "fetched": 501,
-   "sec": 31.1,
+   "sec": 30.3,
    "kept": 9
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 26,
-   "sec": 8.9,
+   "sec": 7.7,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 80,
-   "sec": 12.7,
+   "sec": 12.2,
    "kept": 7
   },
   {
@@ -75,7 +75,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 132.5,
+   "sec": 131.5,
    "carried": 30,
    "kept": 30
   },
@@ -83,21 +83,21 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 44,
-   "sec": 3.9,
+   "sec": 3.2,
    "kept": 11
   },
   {
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 40.7,
+   "sec": 40.5,
    "kept": 10
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 23,
-   "sec": 68.7,
+   "sec": 68.6,
    "kept": 2
   }
  ],
