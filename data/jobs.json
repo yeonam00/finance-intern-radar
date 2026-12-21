@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21 05:37",
+ "generated_at": "2026-12-21 11:01",
  "today": "2026-12-21",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 965,
-   "sec": 72.4,
+   "fetched": 973,
+   "sec": 65.7,
    "kept": 35
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 221,
-   "sec": 3.5,
+   "sec": 5.5,
    "kept": 1
   },
   {
@@ -38,21 +38,21 @@
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 922,
-   "sec": 51.2,
-   "kept": 20
+   "fetched": 781,
+   "sec": 56.0,
+   "kept": 16
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 244,
-   "sec": 22.5,
+   "fetched": 242,
+   "sec": 22.7,
    "kept": 15
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 501,
+   "fetched": 497,
    "sec": 30.9,
    "kept": 9
   },
@@ -60,14 +60,14 @@
    "name": "잡알리오",
    "ok": true,
    "fetched": 26,
-   "sec": 8.6,
+   "sec": 9.2,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
-   "fetched": 76,
-   "sec": 12.1,
+   "fetched": 77,
+   "sec": 11.2,
    "kept": 7
   },
   {
@@ -75,7 +75,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 131.0,
+   "sec": 132.1,
    "carried": 29,
    "kept": 29
   },
@@ -90,14 +90,14 @@
    "name": "슈퍼루키",
    "ok": true,
    "fetched": 384,
-   "sec": 40.6,
+   "sec": 40.5,
    "kept": 8
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 23,
-   "sec": 68.1,
+   "sec": 67.5,
    "kept": 2
   }
  ],
@@ -295,10 +295,6 @@
      "url": "https://linkareer.com/activity/346642"
     },
     {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686643"
-    },
-    {
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441515"
     },
@@ -356,7 +352,7 @@
    "posted": "2026-12-07",
    "intern": false,
    "category": "회계법인·FAS",
-   "extra": "서울 영등포구 신입 대졸↑ 인턴직 변호사 , 공인회계사 , 경영분석 , 관세사 , 회계사 외 등록일 26/12/07",
+   "extra": "서울 영등포구 신입 대졸↑ 인턴직 공인회계사 , 관세사 , 회계사 , 변호사 , 경영분석 외 등록일 26/12/07",
    "sources": [
     {
      "name": "사람인",
@@ -1285,74 +1281,6 @@
   },
   {
    "source": "사람인",
-   "company": "삼성생명금융서비스",
-   "title": "삼성생명 금융서비스(주) 인턴십 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094",
-   "deadline": "2026-12-23",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 강남구 신입 학력무관 인턴직 자산운용사 , 금융사무 , 금융상품영업 , 손해보험사 , 증권사 외 등록일 26/12/03",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094"
-    }
-   ],
-   "first_seen": "2026-12-21",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
-   "company": "삼성생명금융서비스",
-   "title": "삼성생명금융서비스 AI·금융권 취업 트렌드 교육 및 인턴십 연계 참여자 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836239",
-   "deadline": "2027-01-13",
-   "deadline_note": "상시채용",
-   "posted": "2026-12-15",
-   "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 강남구 신입 학력무관 위촉직 자산운용 , 자산운용사 , 기업금융 , 금융사무 , 금융상품영업 외 수정일 26/12/16",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836239"
-    },
-    {
-     "name": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545313"
-    },
-    {
-     "name": "캐치",
-     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/587075"
-    }
-   ],
-   "first_seen": "2026-12-15",
-   "is_new": false
-  },
-  {
-   "source": "사람인",
-   "company": "삼성화재해상보험",
-   "title": "삼성화재 금융컨설턴트 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861113",
-   "deadline": "2027-01-15",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "은행·보험·기타",
-   "extra": "서울 중구 신입·경력 학력무관 인턴직·위촉직 자산운용 , 자산운용사 , 손해보험사 , 일반은행 , 투자분석 외 수정일 26/12/16",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861113"
-    }
-   ],
-   "first_seen": "2026-12-21",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
    "company": "다산회계법인",
    "title": "[다산회계법인 2본부] 국가 R&D사업 연구비 정산 보조 모집",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566281",
@@ -1433,6 +1361,30 @@
     }
    ],
    "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "source": "잡코리아",
+   "company": "삼성생명금융서비스",
+   "title": "삼성생명금융서비스 AI·금융권 취업 트렌드 교육 및 인턴십 연계 참여자 모집",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545313",
+   "deadline": "2027-01-13",
+   "deadline_note": "상시채용",
+   "posted": "2026-12-15",
+   "intern": false,
+   "category": "은행·보험·기타",
+   "extra": "신입 지원 가능 | 스크랩 | 삼성생명금융서비스 AI·금융권 취업 트렌드 교육 및 인턴십 연계 모집 | ㈜삼성생명금융서비스 | 서울 강남구 | 증권·보험·카드, 컨설턴트, 금융사무, 보험설계사 | 즉시 지원 | 신입",
+   "sources": [
+    {
+     "name": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545313"
+    },
+    {
+     "name": "캐치",
+     "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/587075"
+    }
+   ],
+   "first_seen": "2026-12-15",
    "is_new": false
   },
   {
