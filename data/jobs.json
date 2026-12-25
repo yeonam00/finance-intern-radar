@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-25 07:00",
+ "generated_at": "2026-12-25 12:03",
  "today": "2026-12-25",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1033,
-   "sec": 78.3,
+   "fetched": 1032,
+   "sec": 73.1,
    "kept": 40
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 244,
-   "sec": 8.9,
+   "sec": 5.0,
    "kept": 4
   },
   {
@@ -38,36 +38,36 @@
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 892,
-   "sec": 49.4,
+   "fetched": 887,
+   "sec": 49.2,
    "kept": 23
   },
   {
    "name": "잡코리아",
    "ok": true,
    "fetched": 236,
-   "sec": 22.3,
+   "sec": 22.0,
    "kept": 17
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 486,
-   "sec": 30.5,
+   "fetched": 485,
+   "sec": 30.1,
    "kept": 8
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 27,
-   "sec": 8.9,
+   "sec": 8.8,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 77,
-   "sec": 11.6,
+   "sec": 10.7,
    "kept": 6
   },
   {
@@ -83,7 +83,7 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 29,
-   "sec": 3.0,
+   "sec": 2.7,
    "kept": 3
   },
   {
@@ -97,7 +97,7 @@
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 25,
-   "sec": 67.5,
+   "sec": 68.8,
    "kept": 4
   }
  ],
@@ -1336,26 +1336,6 @@
   },
   {
    "source": "사람인",
-   "company": "다날투자파트너스",
-   "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758",
-   "deadline": "2027-01-12",
-   "deadline_note": null,
-   "posted": null,
-   "intern": false,
-   "category": "VC",
-   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자검토 , 기업분석 , 엑셀러레이팅 , 신사업발굴 외 수정일 26/12/22",
-   "sources": [
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758"
-    }
-   ],
-   "first_seen": "2026-12-22",
-   "is_new": true
-  },
-  {
-   "source": "사람인",
    "company": "타임폴리오캐피탈",
    "title": "[타임폴리오캐피탈]경영관리본부 투자지원팀 인턴채용공고(-1/3)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892983",
@@ -1377,6 +1357,26 @@
    ],
    "first_seen": "2026-12-21",
    "is_new": false
+  },
+  {
+   "source": "사람인",
+   "company": "다날투자파트너스",
+   "title": "[다날투자파트너스] 투자육성팀 인턴 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758",
+   "deadline": "2027-01-12",
+   "deadline_note": null,
+   "posted": null,
+   "intern": false,
+   "category": "VC",
+   "extra": "경기 성남시 분당구 신입 대졸↑ 인턴직 투자분석 , 투자검토 , 기업분석 , 엑셀러레이팅 , 신사업발굴 외 수정일 26/12/22",
+   "sources": [
+    {
+     "name": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566758"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "is_new": true
   },
   {
    "source": "사람인",
