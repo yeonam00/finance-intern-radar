@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-31 08:57",
+ "generated_at": "2026-12-31 12:37",
  "today": "2026-12-31",
  "runner": "GitHub 서버",
  "status": [
   {
    "name": "링커리어",
    "ok": true,
-   "fetched": 1025,
-   "sec": 80.2,
+   "fetched": 1033,
+   "sec": 77.2,
    "kept": 37
   },
   {
    "name": "자소설닷컴",
    "ok": true,
    "fetched": 227,
-   "sec": 10.9,
+   "sec": 4.1,
    "kept": 4
   },
   {
@@ -31,43 +31,43 @@
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/position?query=%ED%88%AC%EC%9E%90+%EC%9D%B8%ED%84%B4&country=kr&years=-1&sort=job.latest_order&limit=20&off",
    "fetched": 0,
-   "sec": 0.3,
+   "sec": 0.2,
    "carried": 1,
    "kept": 1
   },
   {
    "name": "사람인",
    "ok": true,
-   "fetched": 738,
-   "sec": 123.9,
-   "kept": 23
+   "fetched": 775,
+   "sec": 56.4,
+   "kept": 22
   },
   {
    "name": "잡코리아",
    "ok": true,
-   "fetched": 236,
-   "sec": 21.9,
+   "fetched": 238,
+   "sec": 22.9,
    "kept": 18
   },
   {
    "name": "피플앤잡",
    "ok": true,
-   "fetched": 487,
-   "sec": 29.5,
+   "fetched": 492,
+   "sec": 30.9,
    "kept": 8
   },
   {
    "name": "잡알리오",
    "ok": true,
    "fetched": 39,
-   "sec": 11.7,
+   "sec": 11.5,
    "kept": 1
   },
   {
    "name": "벤처투자포털",
    "ok": true,
    "fetched": 75,
-   "sec": 9.9,
+   "sec": 11.9,
    "kept": 7
   },
   {
@@ -75,7 +75,7 @@
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1&srchWord=%EC%9D%B8%ED%84%B4&srchTp=0 (Caused by ConnectTimeoutError(<HTTP",
    "fetched": 0,
-   "sec": 132.7,
+   "sec": 131.5,
    "carried": 36,
    "kept": 36
   },
@@ -83,21 +83,21 @@
    "name": "고려대 경영CDC",
    "ok": true,
    "fetched": 34,
-   "sec": 2.8,
+   "sec": 3.1,
    "kept": 6
   },
   {
    "name": "슈퍼루키",
    "ok": true,
-   "fetched": 320,
-   "sec": 41.0,
+   "fetched": 317,
+   "sec": 41.5,
    "kept": 2
   },
   {
    "name": "회사 채용페이지",
    "ok": true,
    "fetched": 23,
-   "sec": 67.7,
+   "sec": 67.8,
    "kept": 4
   }
  ],
@@ -346,10 +346,6 @@
     {
      "name": "링커리어",
      "url": "https://linkareer.com/activity/373380"
-    },
-    {
-     "name": "사람인",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920833"
     },
     {
      "name": "잡코리아",
@@ -1371,7 +1367,7 @@
    "posted": null,
    "intern": false,
    "category": "VC",
-   "extra": "서울 강남구 신입·경력 대졸↑ 인턴직 금융사무 , 사무행정 , 경영분석 , 경영기획 , 리서치 외 수정일 26/12/24",
+   "extra": "서울 강남구 신입·경력 대졸↑ 인턴직 금융사무 , 사무행정 , 경영기획 , 경영분석 , 리서치 외 수정일 26/12/24",
    "sources": [
     {
      "name": "사람인",
